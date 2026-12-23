@@ -2590,7 +2590,7 @@ main>section:not(.hero) {
     justify-content: space-between;
     width: max-content;
     margin-top: 10px;
-    padding: 17px 22px;
+    padding: 10px 20px;
     gap:10px;
     border: 1px solid #f05a43;
     border-radius: 3px;
