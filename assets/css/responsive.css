@@ -117,9 +117,9 @@
         }
 
         /* Skills  */
-    .expertise-tabs {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
+        .expertise-tabs {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
 
         /* Approach */
 
@@ -375,6 +375,42 @@
             width: 2.5rem;
             height: 2.5rem;
         }
+
+        /* Approach Section */
+        .approach-section {
+            padding: 95px 0;
+        }
+
+        .approach-intro {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .approach-content {
+            grid-template-columns: 1fr;
+            gap: 45px;
+        }
+
+        .approach-visual {
+            min-height: 400px;
+        }
+
+        /* project section */
+            .project-image-wrap {
+        min-height: 350px;
+        padding: 3rem 1.5rem 2rem;
+    }
+
+    .desktop-device {
+        width: 90%;
+    }
+
+    .mobile-device {
+        right: 4%;
+        bottom: 9%;
+        width: 22%;
+    }
     }
 
 
@@ -556,6 +592,60 @@
         .about-social-block {
             grid-column: 1 / -1;
         }
+        /* project section */
+            .project-image-wrap {
+        min-height: 340px;
+        aspect-ratio: auto;
+        padding: 3.5rem 0.75rem 2.5rem;
+    }
+
+    .desktop-device {
+        width: 91%;
+        padding: 6px 6px 9px;
+        border-radius: 9px;
+    }
+
+    .desktop-screen {
+        border-radius: 3px;
+    }
+
+    .desktop-bottom {
+        height: 5px;
+        bottom: -7px;
+    }
+
+    .mobile-device {
+        right: 3%;
+        bottom: 8%;
+        width: 25%;
+        max-width: 120px;
+    }
+
+    .mobile-frame {
+        padding: 5px;
+        border-radius: 19px;
+    }
+
+    .mobile-screen {
+        border-radius: 14px;
+    }
+
+    .mobile-speaker {
+        top: 8px;
+        width: 22px;
+        height: 3px;
+    }
+
+    .mobile-home-indicator {
+        bottom: 8px;
+        height: 2px;
+    }
+
+    .project-image-caption {
+        right: 0.75rem;
+        bottom: 0.75rem;
+        font-size: 0.45rem;
+    }
 
         /* Approach */
 
@@ -810,44 +900,44 @@
         }
 
         /* Skill tabs */
-     .expertise-tabs {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.55rem;
-        padding: 1.25rem 0;
-    }
+        .expertise-tabs {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.55rem;
+            padding: 1.25rem 0;
+        }
 
-    .expertise-tab {
-        min-height: 3.5rem;
-        padding: 0.7rem 0.65rem;
-        gap: 0.4rem;
-        font-size: 0.7rem;
-    }
+        .expertise-tab {
+            min-height: 3.5rem;
+            padding: 0.7rem 0.65rem;
+            gap: 0.4rem;
+            font-size: 0.7rem;
+        }
 
-    .expertise-tab > span {
-        font-size: 0.6rem;
-    }
+        .expertise-tab>span {
+            font-size: 0.6rem;
+        }
 
-    .expertise-panel {
-        padding: 2rem 0;
-    }
+        .expertise-panel {
+            padding: 2rem 0;
+        }
 
-    .expertise-panel-heading {
-        flex-direction: column;
-        gap: 1rem;
-    }
+        .expertise-panel-heading {
+            flex-direction: column;
+            gap: 1rem;
+        }
 
-    .expertise-panel-heading h3 {
-        font-size: 1.45rem;
-    }
+        .expertise-panel-heading h3 {
+            font-size: 1.45rem;
+        }
 
-    .expertise-panel .expertise-tags {
-        gap: 0.55rem;
-    }
+        .expertise-panel .expertise-tags {
+            gap: 0.55rem;
+        }
 
-    .expertise-panel .expertise-tags span {
-        padding: 0.6rem 0.9rem;
-        font-size: 0.75rem;
-    }
+        .expertise-panel .expertise-tags span {
+            padding: 0.6rem 0.9rem;
+            font-size: 0.75rem;
+        }
 
         .work-stack {
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1151,20 +1241,20 @@
         }
 
         .about-socials {
-        gap: 0.5rem;
-    }
+            gap: 0.5rem;
+        }
 
-    .about-socials a {
-        min-height: 2.6rem;
-        padding: 0.55rem 0.7rem;
-        gap: 0.45rem;
-        font-size: 0.68rem;
-    }
+        .about-socials a {
+            min-height: 2.6rem;
+            padding: 0.55rem 0.7rem;
+            gap: 0.45rem;
+            font-size: 0.68rem;
+        }
 
-    .about-socials a svg {
-        width: 0.9rem;
-        height: 0.9rem;
-    }
+        .about-socials a svg {
+            width: 0.9rem;
+            height: 0.9rem;
+        }
 
         /* Projects */
 
@@ -1176,6 +1266,19 @@
             aspect-ratio: 16 / 9;
         }
 
+            .project-image-wrap {
+        min-height: 290px;
+    }
+
+    .desktop-device {
+        width: 94%;
+    }
+
+    .mobile-device {
+        width: 27%;
+        right: 2%;
+        bottom: 9%;
+    }
 
 
         .achievement-grid {
@@ -1282,4 +1385,8 @@
         .project-thumb {
             transition: none;
         }
+            .desktop-device,
+    .mobile-device {
+        transition: none;
+    }
     }
