@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio — web design, development and digital experiences.">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+  <title>Sanjeev — Web Designer & Developer</title>
+</head>
+
+<body>
+
+  <!-- Header Start -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="Home">SL</a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="talk-btn" href="#contact">Let's Talk <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <!-- Header End -->
+
+
+  <main>
+
+    <!-- Hero Section Start -->
+    <section class="hero" id="home">
+      <div class="container hero-container">
+
+        <div class="hero-left">
+          <p class="hero-greeting highlight-text">Hello World</p>
+
+          <h1 class="hero-heading">
+            I design &amp; craft beautiful
+            websites for users, that
+            solves your <em>business tasks</em>
+          </h1>
+
+          <div class="hero-actions">
+            <a class="gradient-btn" href="#projects">
+              See Projects
+              <span class="arrow-icon">➜</span>
+            </a>
+
+            <a class="outline-btn" href="#" id="resumeLink">
+              <span class="resume-icon">▣</span>
+              Resume
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <p>
+            Hello, I'm Sanjeev, a Full Stack Developer
+            &amp; Designer with 10+ years of experience
+            developing and designing — web and
+            mobile applications
+          </p>
+        </div>
+
+      </div>
+    </section>
+    <!-- Hero Section End -->
+
+
+    <!-- About Section Start -->
+    <section class="about-person" id="about">
+      <div class="container">
+        <div class="person-card">
+          <img class="person-photo" src="./assets/images/hero.png" alt="Portrait">
+          <div class="person-copy">
+            <div class="eyebrow">About Me</div>
+            <h2>Meet Sanjeev</h2>
+            <p>
+              I'm a Full Stack Developer and Designer who focuses on creating modern, user-friendly, and visually
+              polished websites that combine thoughtful design with reliable functionality. I build digital experiences
+              that reflect a brand’s identity, engage users, and help businesses grow online.
+            </p>
+            <div class="socials">
+              <a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="GitHub">⌘</a><a href="#"
+                aria-label="X">𝕏</a><a href="mailto:your-email@example.com" aria-label="Email">✉</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End -->
+
+
+    <!-- Skills Section Start -->
+    <section class="skills-section" id="skills">
+
+      <div class="container">
+
+        <div class="skills-intro">
+          <div class="sec-eyebrow-img">
+            <img src="./assets/images/skills.png" alt="skill-image">
+          </div>
+          <span class="eyebrow">MY SKILLS</span>
+
+          <h2 class="skills-main-heading">
+            I build things for <span class="highlight-text">the people.</span>
+          </h2>
+
+          <h3 class="skills-tagline">
+            I can
+            <span>Design</span>
+            <span>Develop</span>
+            <span>Deploy.</span>
+          </h3>
+
+          <div class="skills-description">
+            <p>
+              My go-to stack is <strong>Next.js (with TypeScript and Sass)</strong>,
+              which was previously known as the MERN Stack for web-based solutions.
+              I have collaborated with developers to create a variety of
+              open-source solutions.
+            </p>
+
+            <p>
+              I have a thing for making unique user interfaces, so I always
+              design the systems on Figma from scratch and code them using
+              <strong>Tailwind CSS</strong> (did previously using Sass),
+              giving the app a unique new look and better control and customizability.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-layout">
+
+          <div class="skills-labels">
+
+            <div class="skills-label">
+              <h3>Skills</h3>
+              <span>→</span>
+            </div>
+
+            <div class="skills-label">
+              <h3>Work Stack</h3>
+              <span>→</span>
+            </div>
+
+          </div>
+
+          <div class="skills-content">
+
+            <div class="skill-tabs" role="group" aria-label="Skill categories">
+
+              <button class="skill-tab" type="button" data-category="frontend" aria-pressed="false">
+                Frontend
+              </button>
+
+              <button class="skill-tab" type="button" data-category="backend" aria-pressed="false">
+                Backend
+              </button>
+
+              <button class="skill-tab" type="button" data-category="devops" aria-pressed="false">
+                DevOps
+              </button>
+
+              <button class="skill-tab" type="button" data-category="databases" aria-pressed="false">
+                Databases
+              </button>
+
+              <button class="skill-tab" type="button" data-category="cloud" aria-pressed="false">
+                Cloud
+              </button>
+
+              <button class="skill-tab" type="button" data-category="other" aria-pressed="false">
+                Other
+              </button>
+
+            </div>
+
+            <div class="work-stack">
+
+              <!-- Frontend Skills Start -->
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">TS</span>
+                <span>TypeScript</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">JS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">N</span>
+                <span>Next.js 13</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">N</span>
+                <span>Next.js 12</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">⚛</span>
+                <span>React.js</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend backend">
+                <span class="stack-icon">RN</span>
+                <span>React Native</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">5</span>
+                <span>HTML</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">≈</span>
+                <span>Tailwind CSS</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">3</span>
+                <span>CSS</span>
+              </div>
+
+              <div class="stack-item" data-categories="frontend">
+                <span class="stack-icon">S</span>
+                <span>Sass</span>
+              </div>
+              <!-- Frontend Skills End -->
+
+
+              <!-- Backend Skills Start -->
+              <div class="stack-item" data-categories="backend">
+                <span class="stack-icon">JS</span>
+                <span>Node.js</span>
+              </div>
+
+              <div class="stack-item" data-categories="backend">
+                <span class="stack-icon">EX</span>
+                <span>Express.js</span>
+              </div>
+
+              <div class="stack-item" data-categories="backend">
+                <span class="stack-icon">◇</span>
+                <span>Prisma</span>
+              </div>
+
+              <div class="stack-item" data-categories="backend">
+                <span class="stack-icon">M</span>
+                <span>Mongoose</span>
+              </div>
+
+              <div class="stack-item" data-categories="backend">
+                <span class="stack-icon">F</span>
+                <span>Firebase</span>
+              </div>
+
+              <div class="stack-item" data-categories="backend">
+                <span class="stack-icon">≡</span>
+                <span>Microservices</span>
+              </div>
+              <!-- Backend Skills End -->
+
+
+              <!-- Database Skills Start -->
+              <div class="stack-item" data-categories="databases">
+                <span class="stack-icon">SQL</span>
+                <span>MySQL</span>
+              </div>
+
+              <div class="stack-item" data-categories="databases">
+                <span class="stack-icon">PG</span>
+                <span>PostgreSQL</span>
+              </div>
+
+              <div class="stack-item" data-categories="databases">
+                <span class="stack-icon">SQ</span>
+                <span>SQLite</span>
+              </div>
+
+              <div class="stack-item" data-categories="databases">
+                <span class="stack-icon">M</span>
+                <span>MongoDB</span>
+              </div>
+
+              <div class="stack-item" data-categories="databases">
+                <span class="stack-icon">F</span>
+                <span>Firestore</span>
+              </div>
+              <!-- Database Skills End -->
+
+
+              <!-- DevOps Skills Start -->
+              <div class="stack-item" data-categories="devops">
+                <span class="stack-icon">◉</span>
+                <span>Docker</span>
+              </div>
+
+              <div class="stack-item" data-categories="devops">
+                <span class="stack-icon">CI</span>
+                <span>CI/CD</span>
+              </div>
+
+              <div class="stack-item" data-categories="devops">
+                <span class="stack-icon">L</span>
+                <span>Linux CLI</span>
+              </div>
+
+              <div class="stack-item" data-categories="devops">
+                <span class="stack-icon">↯</span>
+                <span>REST APIs</span>
+              </div>
+
+              <div class="stack-item" data-categories="devops">
+                <span class="stack-icon">▲</span>
+                <span>Vercel</span>
+              </div>
+              <!-- DevOps Skills End -->
+
+
+              <!-- Cloud Skills Start -->
+              <div class="stack-item" data-categories="cloud">
+                <span class="stack-icon">AWS</span>
+                <span>AWS</span>
+              </div>
+
+              <div class="stack-item" data-categories="cloud">
+                <span class="stack-icon">G</span>
+                <span>GCP</span>
+              </div>
+
+              <div class="stack-item" data-categories="cloud">
+                <span class="stack-icon">AZ</span>
+                <span>Microsoft Azure</span>
+              </div>
+              <!-- Cloud Skills End -->
+
+
+              <!-- Other Skills Start -->
+              <div class="stack-item" data-categories="other">
+                <span class="stack-icon">GH</span>
+                <span>Git & GitHub</span>
+              </div>
+
+              <div class="stack-item" data-categories="other">
+                <span class="stack-icon">E</span>
+                <span>ESLint</span>
+              </div>
+
+              <div class="stack-item" data-categories="other">
+                <span class="stack-icon">C</span>
+                <span>C++/C</span>
+              </div>
+              <!-- Other Skills End -->
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- Skills Section End -->
+
+
+    <!-- Projects Section Start -->
+    <section class="portfolio-projects" id="projects">
+
+      <div class="projects-container">
+
+        <div class="projects-heading">
+          <div class="sec-eyebrow-img">
+            <img src="./assets/images/project-management.png" alt="skill-image">
+          </div>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="project-showcase">
+
+          <button class="project-nav project-prev" type="button" aria-label="Previous project">
+            &#8592;
+          </button>
+
+          <div class="project-slider" tabindex="0" aria-label="Project showcase">
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 1 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 1 mobile preview">
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 2 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 2 mobile preview">
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 3 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 3 mobile preview">
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 4 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 4 mobile preview">
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 5 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 5 mobile preview">
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 6 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 6 mobile preview">
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 7 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 7 mobile preview">
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide">
+              <div class="project-preview">
+                <div class="desktop-preview">
+                  <img src="./assets/images/booster-desktop.png" alt="Project 8 desktop preview">
+                </div>
+                <div class="mobile-preview">
+                  <img src="./assets/images/booster-mobile.png" alt="Project 8 mobile preview">
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <button class="project-nav project-next" type="button" aria-label="Next project">
+            &#8594;
+          </button>
+
+        </div>
+
+        <!-- Project Thumbnails Start -->
+        <div class="project-thumbnails" aria-label="Choose a project">
+
+          <button class="project-thumb active" type="button" data-slide="0" aria-label="Project 1" aria-current="true">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>1</span>
+          </button>
+
+          <button class="project-thumb" type="button" data-slide="1" aria-label="Project 2">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>2</span>
+          </button>
+
+          <button class="project-thumb" type="button" data-slide="2" aria-label="Project 3">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>3</span>
+          </button>
+
+          <button class="project-thumb" type="button" data-slide="3" aria-label="Project 4">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>4</span>
+          </button>
+
+          <button class="project-thumb" type="button" data-slide="4" aria-label="Project 5">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>5</span>
+          </button>
+
+          <button class="project-thumb" type="button" data-slide="5" aria-label="Project 6">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>6</span>
+          </button>
+
+          <button class="project-thumb" type="button" data-slide="6" aria-label="Project 7">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>7</span>
+          </button>
+
+          <button class="project-thumb" type="button" data-slide="7" aria-label="Project 8">
+            <img src="./assets/images/booster-desktop.png" alt="">
+            <span>8</span>
+          </button>
+
+        </div>
+        <!-- Project Thumbnails End -->
+
+      </div>
+
+    </section>
+    <!-- Projects Section End -->
+
+
+    <!-- Approach Section Start -->
+    <section>
+      <div class="container split">
+        <div>
+          <div class="sec-eyebrow-img">
+            <img src="./assets/images/freelance.png" alt="skill-image">
+          </div>
+          <div class="eyebrow">How I Work</div>
+          <h2 class="section-title">My <spn class="highlight-text">Approach</spn>
+          </h2>
+          <p class="body-copy">I believe in thoughtful design, clean code and simple solutions. My goal is to build
+            websites that not only look great but also deliver real value for your business.</p>
+        </div>
+        <img class="approach-art" src="./assets/images/laptop.png" alt="Abstract web design illustration">
+      </div>
+    </section>
+    <!-- Approach Section End -->
+
+
+    <!-- Technical Stack Section Start -->
+    <section>
+      <div class="container skills" id="skills">
+        <h2 class="section-title">Skills &amp; <span class="highlight-text">Technical Stack</span> </h2>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <div class="skill-icon">◉</div>
+            <h3>Design</h3>
+            <p>UI/UX, Visual Design,<br>Figma</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Frontend</h3>
+            <p>React, Next.js,<br>Tailwind CSS</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">⬡</div>
+            <h3>Backend</h3>
+            <p>Node.js, Express,<br>Database</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">⚒</div>
+            <h3>Tools &amp; Platforms</h3>
+            <p>Git, Vercel, VS Code</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Technical Stack Section End -->
+
+
+    <!-- Experience Section Start -->
+    <section id="experience">
+      <div class="container experience-grid">
+        <div>
+          <div class="sec-eyebrow-img">
+            <img src="./assets/images/experience.png" alt="experience-image">
+          </div>
+          <h2 class="section-title">Work <span class="highlight-text">Experience</span> </h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3>Senior Web Developer</h3>
+              <div class="meta highlight-text">Avology Technologies · 2021 – Present</div>
+              <p>Lead development of modern web applications and improve user experience.</p>
+            </article>
+            <article class="timeline-item">
+              <h3>Frontend Developer</h3>
+              <div class="meta highlight-text">Avology Technologies · 2019 – 2021</div>
+              <p>Built responsive and accessible interfaces for web and mobile.</p>
+            </article>
+            <article class="timeline-item">
+              <h3>Web Developer</h3>
+              <div class="meta highlight-text">Avology Technologies · 2017 – 2019</div>
+              <p>Developed and maintained websites and web applications.</p>
+            </article>
+          </div>
+        </div>
+        <div class="experience-art">
+          <img class="approach-art" src="./assets/images/suitcase.png" alt="Briefcase illustration">
+        </div>
+      </div>
+    </section>
+    <!-- Experience Section End -->
+
+
+    <!-- Achievements Section Start -->
+    <section id="achievements">
+      <div class="container">
+        <div class="sec-eyebrow-img">
+          <img src="./assets/images/achievement.png" alt="achievement-image">
+        </div>
+        <h2 class="section-title"><span class="highlight-text">Achievements</span> &amp; Recognition</h2>
+        <div class="achievement-grid">
+          <article class="achievement">
+            <span class="big-icon">🏆</span>
+            <p>Recognized for<br>outstanding work</p>
+          </article>
+          <article class="achievement">
+            <span class="big-icon">★</span>
+            <p>Contributor to<br>open source projects</p>
+          </article>
+          <article class="achievement">
+            <span class="big-icon">♙</span>
+            <p>Completed advanced<br>web development course</p>
+          </article>
+        </div>
+        <div class="quote">
+          <div class="quote-mark">“</div>
+          <blockquote>Thoughtful design can turn ideas into impact.<br>I'm here to solve real problems and keep learning
+            along the way.</blockquote>
+        </div>
+      </div>
+    </section>
+    <!-- Achievements Section End -->
+
+
+    <!-- Contact Section Start -->
+    <section id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="sec-eyebrow-img">
+            <img src="./assets/images/contact.png" alt="contact-image">
+          </div>
+          <div class="eyebrow">Get in touch</div>
+          <h2 class="section-title">Let's <span class="highlight-text">Work</span> Together</h2>
+          <p class="body-copy">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="GitHub">⌘</a>
+            <a href="#" aria-label="X">𝕏</a>
+            <a href="mailto:your-email@example.com" aria-label="Email">✉</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input name="name" placeholder="Name" aria-label="Name" required>
+            <input name="phone" placeholder="Phone" aria-label="Phone" required>
+          </div>
+          <input name="email" type="email" placeholder="Email" aria-label="Email" required>
+          <textarea name="message" placeholder="Project Details" aria-label="Project Details" required></textarea>
+          <button class="gradient-btn" type="submit">Send Message <span>→</span></button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact Section End -->
+
+  </main>
+
+
+  <!-- Footer Start -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Copyright © 2026<span id="year"></span> <strong>Sanjeev Lakhanpal</strong>. All rights reserved.</span>
+      <span>Designed &amp; built with care <strong>♥</strong></span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <!-- Footer End -->
+
+
+  <script src="./assets/js/index.js"></script>
+</body>
+
+</html>
