@@ -176,10 +176,10 @@ main>section:not(.hero) {
 }
 
 .logo {
-    background: linear-gradient(110deg, #e83e9c, #9147ff);
+    background: var(--gradient-primary);
     -webkit-background-clip: text;
     background-clip: text;
-    color: transparent;
+    -webkit-text-fill-color: transparent;
 
     font-family: var(--font-primary);
     font-size: clamp(2rem, 2vw, 3rem);
