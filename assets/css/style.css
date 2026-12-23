@@ -20,7 +20,7 @@
     --gradient-primary: linear-gradient(110deg, #eb3997, #9638f5);
     --container-width: 90rem;
     --container-padding: 4rem;
-    --section-spacing: clamp(2rem, 8vw, 4rem);
+    --section-spacing: clamp(2rem, 5vw, 3rem);
     --radius-small: 0.5rem;
     --radius-medium: 0.875rem;
     --radius-large: 1.5rem;
@@ -1103,11 +1103,6 @@ main>section:not(.hero) {
 
 
 /* Skills & Technical Stack Section CSS Start */
-
-.skills {
-    margin-top: var(--section-spacing);
-}
-
 
 .skills .section-title {
     margin-bottom: 2.5rem;
