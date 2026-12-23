@@ -505,3 +505,15 @@ document.addEventListener("DOMContentLoaded", function () {
     // Initialize
     updateSlider(0);
 });
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+});

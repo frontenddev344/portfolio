@@ -573,8 +573,6 @@ main>section:not(.hero) {
     height: 100%;
     object-fit: cover;
     object-position: center top;
-    mix-blend-mode: luminosity;
-    filter: contrast(1.1) brightness(0.85);
 }
 
 .hero-image-overlay {
@@ -1324,6 +1322,7 @@ main>section:not(.hero) {
     align-items: flex-end;
     justify-content: space-between;
     gap: 3rem;
+    flex-wrap:wrap;
     margin-bottom: clamp(3rem, 6vw, 5.5rem);
 }
 
@@ -2642,46 +2641,206 @@ main>section:not(.hero) {
 
 /* Contact Section CSS Start */
 
-/* Footer Section CSS Start */
+
+
+/* ================================
+   FOOTER SECTION
+================================ */
 
 .footer {
-    padding: 1.75rem 0;
-
-    background: var(--color-dark-soft);
-    border-top: 0.0625rem solid var(--color-border);
+    position: relative;
+    padding: 85px 0 25px;
+    overflow: hidden;
+    border-top: 1px solid rgba(245, 238, 235, 0.15);
+    background: #111111;
 }
 
+/* Main Footer */
 
-.footer-inner {
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.7fr 0.8fr;
+    gap: 70px;
+    padding-bottom: 85px;
+}
+
+/* Brand */
+
+.footer-logo {
+    display: inline-block;
+    color: #f5eeeb;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    text-decoration: none;
+    margin-bottom: 18px;
+}
+
+.footer-logo span {
+    color: #f05a43;
+}
+
+.footer-brand p {
+    max-width: 280px;
+    color: #938583;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Navigation */
+
+.footer-heading {
+    display: block;
+    color: #938583;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    margin-bottom: 25px;
+}
+
+.footer-navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.footer-navigation a {
+    color: #f5eeeb;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-navigation a:hover {
+    color: #f05a43;
+}
+
+/* Connect */
+
+.footer-connect > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #f5eeeb;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-connect > a span {
+    color: #f05a43;
+    transition: transform 0.3s ease;
+}
+
+.footer-connect > a:hover {
+    color: #f05a43;
+}
+
+.footer-connect > a:hover span {
+    transform: translate(4px, -4px);
+}
+
+.footer-socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(245, 238, 235, 0.2);
+    border-radius: 50%;
+    color: #f5eeeb;
+    font-size: 13px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #fff;
+    border-color: #f05a43;
+    background: #f05a43;
+    transform: translateY(-4px);
+}
+
+/* Large Typography */
+
+.footer-big-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 0 55px;
+    border-top: 1px solid rgba(245, 238, 235, 0.15);
+    color: #f5eeeb;
+    font-size: clamp(45px, 9vw, 115px);
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -5px;
+}
+
+.footer-big-text span {
+    color: #f05a43;
+}
+
+/* Bottom Bar */
+
+.footer-bottom {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
-
-    gap: 1.25rem;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(245, 238, 235, 0.15);
+    color: #938583;
+    font-size: 11px;
 }
 
-.footer-inner span,
-.footer-inner a {
-    color: var(--color-muted);
-
-    font-size: clamp(0.75rem, 1vw, 0.875rem);
+.footer-bottom strong {
+    color: #f5eeeb;
+    font-weight: 500;
 }
 
-.footer-inner strong {
-    color: var(--color-white);
+.footer-made {
+    letter-spacing: 1px;
+    font-size: 9px;
 }
 
-.footer-inner strong:last-child {
-    color: var(--color-secondary);
+.footer-made strong {
+    color: #f05a43;
+    font-size: 14px;
+    margin-left: 4px;
 }
 
-.footer-inner a {
-    transition: color var(--transition);
+.back-to-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #f5eeeb;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-.footer-inner a:hover {
-    color: var(--color-white);
+.back-to-top span {
+    color: #f05a43;
+    font-size: 17px;
+    transition: transform 0.3s ease;
 }
 
-/* Footer Section CSS End */
+.back-to-top:hover {
+    color: #f05a43;
+}
+
+.back-to-top:hover span {
+    transform: translateY(-4px);
+}
+
+
+
+
