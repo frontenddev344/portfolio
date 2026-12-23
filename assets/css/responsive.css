@@ -1,967 +1,1285 @@
-/*  Responisve CSS Start */
+    /*  Responisve CSS Start */
 
-@media (max-width: 1199px) {
+    @media (max-width: 1199px) {
 
-    .skills-layout {
-        grid-template-columns: 15rem minmax(0, 1fr);
-        gap: 2rem;
+        .skills-layout {
+            grid-template-columns: 15rem minmax(0, 1fr);
+            gap: 2rem;
+        }
+
+        .skills-intro {
+            max-width: 48rem;
+        }
+
+        .skills-labels {
+            gap: 4rem;
+        }
+
+        .skill-tabs {
+            gap: 0.6rem;
+        }
+
+        .skill-tab {
+            padding: 0.65rem 1rem;
+        }
+
+        .work-stack {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            column-gap: 1.2rem;
+            row-gap: 1.4rem;
+        }
+
+        /* Hero */
+        .hero-container {
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 2rem;
+            padding: 0 2.5rem;
+        }
+
+        .hero-heading {
+            font-size: clamp(3.2rem, 5.5vw, 4.8rem);
+        }
+
+        .hero-right {
+            min-height: 34rem;
+        }
+
+        .hero-image-wrap {
+            height: 34rem;
+        }
+
     }
 
-    .skills-intro {
-        max-width: 48rem;
-    }
+    @media (max-width: 1024px) {
 
-    .skills-labels {
-        gap: 4rem;
-    }
+        /* Global container */
 
-    .skill-tabs {
-        gap: 0.6rem;
-    }
+        :root {
+            --container-padding: 2.5rem;
+        }
 
-    .skill-tab {
-        padding: 0.65rem 1rem;
-    }
+        /* Navigation */
 
-    .work-stack {
+        .nav {
+            gap: 1.25rem;
+        }
+
+        .nav-links {
+            gap: 1rem;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 40rem;
+            padding: 4rem 0;
+        }
+
+        .hero-container {
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 1.5rem;
+            padding: 0 2.5rem;
+        }
+
+        .hero-heading {
+            font-size: clamp(2.9rem, 5.2vw, 4rem);
+        }
+
+        .hero-description {
+            font-size: 0.95rem;
+        }
+
+        .hero-right {
+            min-height: 30rem;
+        }
+
+        .hero-image-wrap {
+            width: 95%;
+            height: 30rem;
+        }
+
+        .hero-orbit-circle {
+            width: 6.5rem;
+            height: 6.5rem;
+            left: -3%;
+        }
+
+
+
+
+        /* About */
+
+        .person-card {
+            gap: 1.5rem;
+        }
+
+        .person-photo {
+            min-height: 18rem;
+        }
+
+        /* Skills  */
+    .expertise-tabs {
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        column-gap: 1.2rem;
-        row-gap: 1.4rem;
     }
 
-}
+        /* Approach */
 
-@media (max-width: 1024px) {
+        .split {
+            gap: 2.5rem;
+        }
 
-    /* Global container */
+        /* Skills */
 
-    :root {
-        --container-padding: 2.5rem;
+        .skill-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        /* Projects */
+
+        .project-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        /* Experience */
+
+        .experience-grid {
+            gap: 2.5rem;
+        }
+
+        /* Contact */
+
+        .contact-grid {
+            gap: 2.5rem;
+        }
+
+        .nav {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        /* Fixed-size hamburger button */
+        .menu-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 2.75rem;
+            height: 2.75rem;
+            min-width: 2.75rem;
+            flex: 0 0 2.75rem;
+
+            padding: 0;
+            margin: 0;
+
+            background: transparent;
+            border: none;
+            color: var(--color-white);
+
+            font-size: 1.75rem;
+            line-height: 1;
+            text-align: center;
+
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        /* Keep Let's Talk button in a stable position */
+        .talk-btn {
+            margin-left: auto;
+            flex-shrink: 0;
+        }
+
+        /* Dropdown menu */
+        .nav-links {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+
+            display: flex !important;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 0;
+
+            max-height: 0;
+            overflow: hidden;
+
+            padding: 0 1.5rem;
+
+            background: rgba(11, 11, 11, 0.98);
+            border-bottom: 1px solid transparent;
+
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+
+            transform: translateY(-8px);
+
+            transition:
+                max-height 0.35s ease,
+                padding 0.35s ease,
+                opacity 0.25s ease,
+                transform 0.35s ease,
+                border-color 0.35s ease,
+                visibility 0s linear 0.35s;
+
+            z-index: 1001;
+        }
+
+        .nav-links.open {
+            max-height: 30rem;
+
+            padding: 1rem 1.5rem;
+
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+
+            transform: translateY(0);
+
+            border-bottom-color: var(--color-border);
+
+            transition:
+                max-height 0.4s ease,
+                padding 0.35s ease,
+                opacity 0.25s ease,
+                transform 0.35s ease,
+                border-color 0.35s ease,
+                visibility 0s;
+        }
+
+        .nav-links a {
+            display: block;
+            width: 100%;
+            padding: 0.85rem 0;
+        }
+
+        .project-thumbnails {
+            gap: .65rem;
+            padding: .75rem;
+        }
+
+        .project-thumb {
+            flex: 0 0 calc((100% - 1.95rem) / 4);
+            height: 4rem;
+        }
     }
 
-    /* Navigation */
+    @media (max-width: 991px) {
+        /* About section */
 
-    .nav {
-        gap: 1.25rem;
+        .about-main {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        .about-heading {
+            max-width: 48rem;
+            font-size: clamp(3.5rem, 8vw, 5.5rem);
+        }
+
+        .about-description {
+            max-width: 38rem;
+        }
+
+        .about-bottom {
+            grid-template-columns: repeat(3, 1fr);
+            row-gap: 2.5rem;
+        }
+
+        .about-social-block {
+            grid-column: 1 / -1;
+            gap: 1rem;
+        }
+
+        /* About section */
+        .skills-intro {
+            max-width: 100%;
+            margin-bottom: 3rem;
+        }
+
+        .skills-main-heading {
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        .skills-layout {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .skills-labels {
+            flex-direction: row;
+            align-items: center;
+            gap: 2rem;
+            padding-top: 0;
+        }
+
+        .skills-label {
+            gap: 0.6rem;
+        }
+
+        .skills-label h3 {
+            font-size: 1.1rem;
+        }
+
+        .skills-label span {
+            font-size: 1.2rem;
+        }
+
+        .skill-tabs {
+            margin-bottom: 2rem;
+        }
+
+        .work-stack {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            column-gap: 1rem;
+            row-gap: 1.3rem;
+        }
+
+        .stack-item {
+            font-size: 0.9rem;
+            gap: 0.6rem;
+        }
+
+        .stack-item span:last-child {
+            white-space: normal;
+        }
+
+        .project-thumbnails {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.75rem;
+        }
+
+        .project-thumb {
+            height: 4rem;
+        }
+
+        .projects-container {
+            padding: 0 2rem;
+        }
+
+        .project-showcase {
+            gap: 0.75rem;
+        }
+
+        .project-preview {
+            min-height: 24rem;
+        }
+
+        .project-thumbnails {
+            justify-content: flex-start;
+        }
+
+        .project-nav {
+            width: 2.5rem;
+            height: 2.5rem;
+        }
     }
 
-    .nav-links {
-        gap: 1rem;
+
+    @media (max-width: 767px) {
+
+        /* Global */
+
+        :root {
+            --container-padding: 1.5625rem;
+            --section-spacing: clamp(3.5rem, 10vw, 5rem);
+        }
+
+        html {
+            scroll-padding-top: 5rem;
+        }
+
+        /* Navigation */
+
+        .nav {
+            min-height: 4.5rem;
+        }
+
+        .nav-links {
+            display: none;
+        }
+
+        .nav-links.open {
+            display: flex;
+        }
+
+        .nav-links {
+            position: absolute;
+            top: 100%;
+            left: 0;
+
+            width: 100%;
+            padding: 1.5rem 1.5625rem;
+
+            display: none;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1.25rem;
+
+            background: var(--color-dark-soft);
+            border-bottom: 0.0625rem solid var(--color-border);
+        }
+
+        .nav-links.active {
+            display: flex;
+        }
+
+        .nav-links a {
+            font-size: clamp(0.9375rem, 3vw, 1.0625rem);
+        }
+
+        .talk-btn {
+            margin-left: auto;
+        }
+
+        .menu-toggle {
+            display: block;
+        }
+
+        /* Hero */
+
+        .hero {
+            min-height: auto;
+            padding: 4rem 0 2rem;
+        }
+
+        .hero-container {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            padding: 0 1.5rem;
+        }
+
+        .hero-left {
+            max-width: 40rem;
+        }
+
+        .hero-status {
+            margin-bottom: 1.5rem;
+            font-size: 0.75rem;
+        }
+
+        .hero-heading {
+            font-size: clamp(2.8rem, 9vw, 4.5rem);
+            line-height: 1;
+        }
+
+        .heading-highlight {
+            font-size: 1.02em;
+        }
+
+        .hero-description {
+            max-width: 34rem;
+            margin-top: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .hero .hero-actions {
+            margin-top: 1.75rem;
+            gap: 0.75rem;
+        }
+
+        .hero-social-proof {
+            margin-top: 2rem;
+        }
+
+        .hero-right {
+            width: 100%;
+            max-width: 34rem;
+            min-height: 31rem;
+            margin: 0 auto;
+        }
+
+        .hero-image-wrap {
+            width: 85%;
+            height: 31rem;
+        }
+
+        .hero-image-ring {
+            width: 90%;
+        }
+
+        .hero-orbit-circle {
+            left: 0;
+            top: 40%;
+        }
+
+        .hero-star {
+            left: 0;
+            bottom: 3%;
+        }
+
+        /* About */
+
+        .about-studio {
+            padding: 4.5rem 0;
+        }
+
+        .about-main {
+            padding: 3.5rem 0;
+            gap: 2.5rem;
+        }
+
+        .about-topline {
+            align-items: flex-start;
+        }
+
+        .about-index,
+        .about-location {
+            font-size: 0.62rem;
+        }
+
+        .about-heading {
+            font-size: clamp(2.8rem, 9vw, 4.5rem);
+            line-height: 1.05;
+        }
+
+        .about-eyebrow {
+            margin-bottom: 1.25rem;
+        }
+
+        .about-description-content h3 {
+            font-size: 1.35rem;
+        }
+
+        .about-description-content p {
+            font-size: 0.9rem;
+        }
+
+        .about-bottom {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 2rem 1.5rem;
+            padding-top: 2rem;
+        }
+
+        .about-social-block {
+            grid-column: 1 / -1;
+        }
+
+        /* Approach */
+
+        .split {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .approach-art {
+            max-height: 22rem;
+        }
+
+        /* Skills */
+
+        .skill-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-card {
+            min-height: 11rem;
+            padding: 1.25rem;
+        }
+
+        /* Projects */
+
+        .project-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .project-info {
+            padding: 1rem;
+            gap: 0.625rem;
+        }
+
+        /* Experience */
+
+        .experience-grid {
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+
+        .experience-art {
+            max-width: 35rem;
+        }
+
+        /* Achievements */
+
+        .achievement-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        /* Contact */
+
+        .contact-grid {
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+
+        /* Footer */
+
+        .footer-inner {
+            justify-content: center;
+            text-align: center;
+            gap: 0.875rem;
+        }
+
+        .skills-section {
+            padding: 4rem 0;
+        }
+
+        .sec-eyebrow-img {
+            max-width: 42px;
+            margin-bottom: 1rem;
+        }
+
+        .skills-intro {
+            margin-bottom: 2.5rem;
+        }
+
+        .skills-main-heading {
+            font-size: clamp(1.9rem, 6vw, 2.6rem);
+            line-height: 1.2;
+        }
+
+        .skills-tagline {
+            font-size: clamp(1.1rem, 3.5vw, 1.4rem);
+            line-height: 1.5;
+        }
+
+        .skills-description {
+            gap: 0.85rem;
+            margin-top: 1.25rem;
+        }
+
+        .skills-description p {
+            font-size: 0.92rem;
+            line-height: 1.8;
+        }
+
+        .skills-layout {
+            gap: 1.5rem;
+        }
+
+        .skills-labels {
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .skills-label h3 {
+            font-size: 1rem;
+        }
+
+        .skill-tabs {
+            gap: 0.6rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .skill-tab {
+            padding: 0.6rem 0.95rem;
+            font-size: 0.85rem;
+        }
+
+        .work-stack {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 1.25rem;
+            row-gap: 1.4rem;
+        }
+
+        .stack-item {
+            font-size: 0.9rem;
+            gap: 0.65rem;
+        }
+
+        .stack-icon {
+            width: 1.3rem;
+            height: 1.3rem;
+        }
+
+        .stack-item.highlighted {
+            opacity: 1;
+            transform: translateX(0.1rem);
+        }
+
+        .stack-item.dimmed {
+            opacity: 0.18;
+        }
+
+        .stack-item.highlighted .stack-icon {
+            color: #ffffff;
+            background: linear-gradient(135deg, #ff5938, #a91230);
+        }
     }
 
-    /* Hero */
+    @media (max-width: 575px) {
+        /* Hero */
 
-    .hero .hero-container {
-        grid-template-columns: 1.2fr 0.8fr;
-        gap: 2.1875rem;
-        padding: 0 2.5rem;
-    }
+        .hero {
+            padding: 3.5rem 0 2rem;
+        }
 
-    .hero-heading {
-        font-size: clamp(2rem, 4vw, 2.5rem);
-    }
+        .hero-container {
+            padding: 0 1.25rem;
+            gap: 2.5rem;
+        }
 
-    .hero-greeting {
-        font-size: clamp(2.5rem, 5vw, 3.125rem);
-    }
+        .hero-heading {
+            font-size: clamp(2.7rem, 9.5vw, 3.7rem);
+            letter-spacing: -0.065em;
+        }
 
-    .hero-right p {
-        font-size: clamp(1rem, 2vw, 1.125rem);
-    }
+        .hero-description {
+            font-size: 0.9rem;
+            line-height: 1.75;
+        }
 
-    /* About */
+        .hero .gradient-btn,
+        .hero .outline-btn {
+            min-height: 3.1rem;
+            padding: 0.45rem 0.9rem;
+            font-size: 0.78rem;
+        }
 
-    .person-card {
-        gap: 1.5rem;
-    }
+        .hero-right {
+            min-height: 27rem;
+        }
 
-    .person-photo {
-        min-height: 18rem;
-    }
+        .hero-image-wrap {
+            height: 27rem;
+        }
 
-    /* Approach */
+        .hero-orbit-circle {
+            width: 5.8rem;
+            height: 5.8rem;
+        }
 
-    .split {
-        gap: 2.5rem;
-    }
+        .hero-orbit-circle a {
+            width: 2.4rem;
+            height: 2.4rem;
+        }
 
-    /* Skills */
+        .hero-orbit-circle span {
+            font-size: 0.38rem;
+        }
 
-    .skill-grid {
+        .skills-section {
+            padding: 3.5rem 0;
+        }
+
+        .sec-eyebrow-img {
+            max-width: 38px;
+        }
+
+        .skills-intro {
+            margin-bottom: 2rem;
+        }
+
+        .skills-main-heading {
+            font-size: clamp(1.8rem, 7.5vw, 2.3rem);
+            line-height: 1.2;
+            letter-spacing: -0.035em;
+        }
+
+        .skills-tagline {
+            margin-top: 0.9rem;
+            font-size: 1.05rem;
+        }
+
+        .skills-description {
+            margin-top: 1.2rem;
+        }
+
+        .skills-description p {
+            font-size: 0.88rem;
+            line-height: 1.75;
+        }
+
+        .skills-labels {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .skills-label {
+            gap: 0.75rem;
+        }
+
+        .skills-label h3 {
+            font-size: 1rem;
+        }
+
+        /* Skill tabs */
+     .expertise-tabs {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    /* Projects */
-
-    .project-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    /* Experience */
-
-    .experience-grid {
-        gap: 2.5rem;
-    }
-
-    /* Contact */
-
-    .contact-grid {
-        gap: 2.5rem;
-    }
-
-    .nav {
-        position: relative;
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-    }
-
-    /* Fixed-size hamburger button */
-    .menu-toggle {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-
-        width: 2.75rem;
-        height: 2.75rem;
-        min-width: 2.75rem;
-        flex: 0 0 2.75rem;
-
-        padding: 0;
-        margin: 0;
-
-        background: transparent;
-        border: none;
-        color: var(--color-white);
-
-        font-size: 1.75rem;
-        line-height: 1;
-        text-align: center;
-
-        cursor: pointer;
-        z-index: 1002;
-    }
-
-    /* Keep Let's Talk button in a stable position */
-    .talk-btn {
-        margin-left: auto;
-        flex-shrink: 0;
-    }
-
-    /* Dropdown menu */
-    .nav-links {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-
-        display: flex !important;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-
-        max-height: 0;
-        overflow: hidden;
-
-        padding: 0 1.5rem;
-
-        background: rgba(11, 11, 11, 0.98);
-        border-bottom: 1px solid transparent;
-
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
-
-        transform: translateY(-8px);
-
-        transition:
-            max-height 0.35s ease,
-            padding 0.35s ease,
-            opacity 0.25s ease,
-            transform 0.35s ease,
-            border-color 0.35s ease,
-            visibility 0s linear 0.35s;
-
-        z-index: 1001;
-    }
-
-    .nav-links.open {
-        max-height: 30rem;
-
-        padding: 1rem 1.5rem;
-
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-
-        transform: translateY(0);
-
-        border-bottom-color: var(--color-border);
-
-        transition:
-            max-height 0.4s ease,
-            padding 0.35s ease,
-            opacity 0.25s ease,
-            transform 0.35s ease,
-            border-color 0.35s ease,
-            visibility 0s;
-    }
-
-    .nav-links a {
-        display: block;
-        width: 100%;
-        padding: 0.85rem 0;
-    }
-
-    .project-thumbnails {
-        gap: .65rem;
-        padding: .75rem;
-    }
-
-    .project-thumb {
-        flex: 0 0 calc((100% - 1.95rem) / 4);
-        height: 4rem;
-    }
-}
-
-@media (max-width: 991px) {
-
-    .skills-intro {
-        max-width: 100%;
-        margin-bottom: 3rem;
-    }
-
-    .skills-main-heading {
-        font-size: clamp(2rem, 5vw, 3rem);
-    }
-
-    .skills-layout {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    .skills-labels {
-        flex-direction: row;
-        align-items: center;
-        gap: 2rem;
-        padding-top: 0;
-    }
-
-    .skills-label {
-        gap: 0.6rem;
-    }
-
-    .skills-label h3 {
-        font-size: 1.1rem;
-    }
-
-    .skills-label span {
-        font-size: 1.2rem;
-    }
-
-    .skill-tabs {
-        margin-bottom: 2rem;
-    }
-
-    .work-stack {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        column-gap: 1rem;
-        row-gap: 1.3rem;
-    }
-
-    .stack-item {
-        font-size: 0.9rem;
-        gap: 0.6rem;
-    }
-
-    .stack-item span:last-child {
-        white-space: normal;
-    }
-
-    .project-thumbnails {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 0.75rem;
-    }
-
-    .project-thumb {
-        height: 4rem;
-    }
-
-    .projects-container {
-        padding: 0 2rem;
-    }
-
-    .project-showcase {
-        gap: 0.75rem;
-    }
-
-    .project-preview {
-        min-height: 24rem;
-    }
-
-    .project-thumbnails {
-        justify-content: flex-start;
-    }
-
-    .project-nav {
-        width: 2.5rem;
-        height: 2.5rem;
-    }
-}
-
-
-@media (max-width: 767px) {
-
-    /* Global */
-
-    :root {
-        --container-padding: 1.5625rem;
-        --section-spacing: clamp(3.5rem, 10vw, 5rem);
-    }
-
-    html {
-        scroll-padding-top: 5rem;
-    }
-
-    /* Navigation */
-
-    .nav {
-        min-height: 4.5rem;
-    }
-
-    .nav-links {
-        display: none;
-    }
-
-    .nav-links.open {
-        display: flex;
-    }
-
-    .nav-links {
-        position: absolute;
-        top: 100%;
-        left: 0;
-
-        width: 100%;
-        padding: 1.5rem 1.5625rem;
-
-        display: none;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1.25rem;
-
-        background: var(--color-dark-soft);
-        border-bottom: 0.0625rem solid var(--color-border);
-    }
-
-    .nav-links.active {
-        display: flex;
-    }
-
-    .nav-links a {
-        font-size: clamp(0.9375rem, 3vw, 1.0625rem);
-    }
-
-    .talk-btn {
-        margin-left: auto;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    /* Hero */
-
-    .hero {
-        min-height: auto;
-        padding: 4.0625rem 0;
-    }
-
-    .hero .hero-container {
-        grid-template-columns: 1fr;
-        gap: 2.1875rem;
-        padding: 0 1.5625rem;
-    }
-
-    .hero-greeting {
-        font-size: clamp(2.375rem, 8vw, 3rem);
-        margin-bottom: 1.25rem;
-    }
-
-    .hero-heading {
-        font-size: clamp(2.125rem, 7vw, 2.75rem);
-        line-height: 1.15;
-    }
-
-    .hero .hero-actions {
-        margin-top: 1.875rem;
-        gap: 0.75rem;
-    }
-
-    .hero-right {
-        max-width: 100%;
-        justify-self: start;
-    }
-
-    .hero-right p {
-        font-size: clamp(1rem, 3.5vw, 1.125rem);
-        line-height: 1.5;
-    }
-
-    /* About */
-
-    .person-card {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto;
-
-        gap: 1.5rem;
-    }
-
-    .person-photo {
-        grid-row: auto;
-        min-height: auto;
-        aspect-ratio: 16 / 10;
-    }
-
-    .person-copy {
-        align-self: auto;
-    }
-
-    .person-points {
-        gap: 0.625rem;
-    }
-
-    /* Approach */
-
-    .split {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    .approach-art {
-        max-height: 22rem;
-    }
-
-    /* Skills */
-
-    .skill-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-    }
-
-    .skill-card {
-        min-height: 11rem;
-        padding: 1.25rem;
-    }
-
-    /* Projects */
-
-    .project-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-    }
-
-    .project-info {
-        padding: 1rem;
-        gap: 0.625rem;
-    }
-
-    /* Experience */
-
-    .experience-grid {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-    }
-
-    .experience-art {
-        max-width: 35rem;
-    }
-
-    /* Achievements */
-
-    .achievement-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-    }
-
-    /* Contact */
-
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-    }
-
-    /* Footer */
-
-    .footer-inner {
-        justify-content: center;
-        text-align: center;
-        gap: 0.875rem;
-    }
-
-    .skills-section {
-        padding: 4rem 0;
-    }
-
-    .sec-eyebrow-img {
-        max-width: 42px;
-        margin-bottom: 1rem;
-    }
-
-    .skills-intro {
-        margin-bottom: 2.5rem;
-    }
-
-    .skills-main-heading {
-        font-size: clamp(1.9rem, 6vw, 2.6rem);
-        line-height: 1.2;
-    }
-
-    .skills-tagline {
-        font-size: clamp(1.1rem, 3.5vw, 1.4rem);
-        line-height: 1.5;
-    }
-
-    .skills-description {
-        gap: 0.85rem;
-        margin-top: 1.25rem;
-    }
-
-    .skills-description p {
-        font-size: 0.92rem;
-        line-height: 1.8;
-    }
-
-    .skills-layout {
-        gap: 1.5rem;
-    }
-
-    .skills-labels {
-        gap: 1.5rem;
-        flex-wrap: wrap;
-    }
-
-    .skills-label h3 {
-        font-size: 1rem;
-    }
-
-    .skill-tabs {
-        gap: 0.6rem;
-        margin-bottom: 1.75rem;
-    }
-
-    .skill-tab {
-        padding: 0.6rem 0.95rem;
-        font-size: 0.85rem;
-    }
-
-    .work-stack {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 1.25rem;
-        row-gap: 1.4rem;
-    }
-
-    .stack-item {
-        font-size: 0.9rem;
-        gap: 0.65rem;
-    }
-
-    .stack-icon {
-        width: 1.3rem;
-        height: 1.3rem;
-    }
-
-    .stack-item.highlighted {
-        opacity: 1;
-        transform: translateX(0.1rem);
-    }
-
-    .stack-item.dimmed {
-        opacity: 0.18;
-    }
-
-    .stack-item.highlighted .stack-icon {
-        color: #ffffff;
-        background: linear-gradient(135deg, #e83e9c, #9147ff);
-    }
-}
-
-@media (max-width: 575px) {
-
-    .skills-section {
-        padding: 3.5rem 0;
-    }
-
-    .sec-eyebrow-img {
-        max-width: 38px;
-    }
-
-    .skills-intro {
-        margin-bottom: 2rem;
-    }
-
-    .skills-main-heading {
-        font-size: clamp(1.8rem, 7.5vw, 2.3rem);
-        line-height: 1.2;
-        letter-spacing: -0.035em;
-    }
-
-    .skills-tagline {
-        margin-top: 0.9rem;
-        font-size: 1.05rem;
-    }
-
-    .skills-description {
-        margin-top: 1.2rem;
-    }
-
-    .skills-description p {
-        font-size: 0.88rem;
-        line-height: 1.75;
-    }
-
-    /* Stack labels vertically */
-    .skills-labels {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.85rem;
-    }
-
-    .skills-label {
-        gap: 0.75rem;
-    }
-
-    .skills-label h3 {
-        font-size: 1rem;
-    }
-
-    /* Skill tabs */
-    .skill-tabs {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 0.55rem;
-        margin-bottom: 1.5rem;
+        padding: 1.25rem 0;
     }
 
-    .skill-tab {
-        width: 100%;
-        padding: 0.65rem 0.35rem;
-        font-size: 0.78rem;
-        white-space: nowrap;
+    .expertise-tab {
+        min-height: 3.5rem;
+        padding: 0.7rem 0.65rem;
+        gap: 0.4rem;
+        font-size: 0.7rem;
     }
 
-    .skill-tab:hover,
-    .skill-tab.active {
-        transform: translateY(-2px);
-    }
-
-    .work-stack {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 0.85rem;
-        row-gap: 1.2rem;
-    }
-
-    .stack-item {
-        font-size: 0.82rem;
-        gap: 0.5rem;
-    }
-
-    .stack-item span:last-child {
-        white-space: normal;
-        overflow-wrap: anywhere;
-        line-height: 1.4;
-    }
-
-    .stack-icon {
-        width: 1.2rem;
-        height: 1.2rem;
+    .expertise-tab > span {
         font-size: 0.6rem;
     }
 
-    .project-thumbnails {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 0.5rem;
-        padding: 0.75rem;
+    .expertise-panel {
+        padding: 2rem 0;
     }
 
-    .project-thumb {
-        height: 3.5rem;
-        border-radius: 0.5rem;
+    .expertise-panel-heading {
+        flex-direction: column;
+        gap: 1rem;
     }
 
-    .project-thumb span {
-        width: 1.2rem;
-        height: 1.2rem;
-        font-size: 0.65rem;
+    .expertise-panel-heading h3 {
+        font-size: 1.45rem;
     }
 
-    .project-thumbnails {
-        gap: .5rem;
-        padding: .65rem;
+    .expertise-panel .expertise-tags {
+        gap: 0.55rem;
     }
 
-    .project-thumb {
-        flex: 0 0 calc((100% - 1.5rem) / 4);
-        height: 3.5rem;
+    .expertise-panel .expertise-tags span {
+        padding: 0.6rem 0.9rem;
+        font-size: 0.75rem;
     }
+
+        .work-stack {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 0.85rem;
+            row-gap: 1.2rem;
+        }
+
+        .stack-item {
+            font-size: 0.82rem;
+            gap: 0.5rem;
+        }
+
+        .stack-item span:last-child {
+            white-space: normal;
+            overflow-wrap: anywhere;
+            line-height: 1.4;
+        }
+
+        .stack-icon {
+            width: 1.2rem;
+            height: 1.2rem;
+            font-size: 0.6rem;
+        }
+
+        .project-thumbnails {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.5rem;
+            padding: 0.75rem;
+        }
+
+        .project-thumb {
+            height: 3.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .project-thumb span {
+            width: 1.2rem;
+            height: 1.2rem;
+            font-size: 0.65rem;
+        }
+
+        .project-thumbnails {
+            gap: .5rem;
+            padding: .65rem;
+        }
+
+        .project-thumb {
+            flex: 0 0 calc((100% - 1.5rem) / 4);
+            height: 3.5rem;
+        }
+
         .portfolio-projects {
-        padding: 4rem 0;
-    }
+            padding: 4rem 0;
+        }
 
-    .projects-container {
-        padding: 0 1.25rem;
-    }
+        .projects-container {
+            padding: 0 1.25rem;
+        }
 
-    .projects-heading {
-        margin-bottom: 1.75rem;
-    }
+        .projects-heading {
+            margin-bottom: 1.75rem;
+        }
 
-    .projects-heading-icon {
-        width: 2.5rem;
-        height: 2.5rem;
-    }
+        .projects-heading-icon {
+            width: 2.5rem;
+            height: 2.5rem;
+        }
 
-    .projects-heading h2 {
-        font-size: 2rem;
-    }
+        .projects-heading h2 {
+            font-size: 2rem;
+        }
 
-    .project-showcase {
-        gap: 0.4rem;
-    }
+        .project-showcase {
+            gap: 0.4rem;
+        }
 
-    .project-preview {
-        min-height: 15rem;
-        aspect-ratio: 1.2 / 1;
-        padding: 0.5rem;
-        border-radius: 1rem;
-    }
+        .project-preview {
+            min-height: 15rem;
+            aspect-ratio: 1.2 / 1;
+            padding: 0.5rem;
+            border-radius: 1rem;
+        }
 
-    .desktop-preview {
-        width: 94%;
-        height: 85%;
-        border-width: 0.25rem;
-        border-radius: 0.75rem;
-    }
+        .desktop-preview {
+            width: 94%;
+            height: 85%;
+            border-width: 0.25rem;
+            border-radius: 0.75rem;
+        }
 
-    .mobile-preview {
-        width: 25%;
-        height: 65%;
-        right: 1%;
-        bottom: 0;
-        border-width: 0.25rem;
-        border-radius: 0.8rem;
-    }
+        .mobile-preview {
+            width: 25%;
+            height: 65%;
+            right: 1%;
+            bottom: 0;
+            border-width: 0.25rem;
+            border-radius: 0.8rem;
+        }
 
-    .project-nav {
-        width: 2rem;
-        height: 2rem;
-        font-size: 1rem;
-    }
+        .project-nav {
+            width: 2rem;
+            height: 2rem;
+            font-size: 1rem;
+        }
 
-    .project-thumbnails {
-        margin-top: 1.25rem;
-        padding: 0.75rem;
-        gap: 0.75rem;
-    }
+        .project-thumbnails {
+            margin-top: 1.25rem;
+            padding: 0.75rem;
+            gap: 0.75rem;
+        }
 
-    .project-thumb {
-        flex-basis: 5rem;
-        height: 3.75rem;
-    }
-}
-
-
-@media (max-width: 480px) {
-
-    /* Global */
-
-    :root {
-        --container-padding: 1.25rem;
-        --section-spacing: 3.5rem;
-    }
-
-    /* Navigation */
-
-    .nav {
-        min-height: 4.25rem;
-    }
-
-    .talk-btn {
-        padding: 0.5625rem 0.875rem;
-        font-size: clamp(0.75rem, 3.5vw, 0.875rem);
-    }
-
-    /* Hero */
-
-    .hero {
-        padding: 3.125rem 0;
-    }
-
-    .hero .hero-container {
-        padding: 0 1.25rem;
-        gap: 1.875rem;
-    }
-
-    .hero-greeting {
-        font-size: clamp(2.125rem, 9vw, 2.625rem);
-    }
-
-    .hero-heading {
-        font-size: clamp(1.875rem, 8vw, 2.125rem);
-        letter-spacing: -0.075rem;
-    }
-
-    .hero .hero-actions {
-        gap: 0.625rem;
-    }
-
-    .hero .gradient-btn,
-    .hero .outline-btn {
-        min-height: 2.5rem;
-        padding: 0 0.8125rem;
-
-        font-size: clamp(0.75rem, 3.5vw, 0.875rem);
-    }
-
-    .hero-right p {
-        font-size: clamp(0.9375rem, 4vw, 1rem);
-    }
-
-    /* About */
-
-    .person-card {
-        padding: 1.25rem;
-    }
-
-    .person-points {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    /* Skills */
-
-    .skill-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .skill-card {
-        min-height: auto;
-        padding: 1.5rem;
-    }
-
-    /* Projects */
-
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .project-image {
-        aspect-ratio: 16 / 9;
+        .project-thumb {
+            flex-basis: 5rem;
+            height: 3.75rem;
+        }
     }
 
 
+    @media (max-width: 480px) {
 
-    .achievement-grid {
-        grid-template-columns: 1fr;
+        /* Global */
+
+        :root {
+            --container-padding: 1.25rem;
+            --section-spacing: 3.5rem;
+        }
+
+        /* Hero */
+
+        .hero {
+            padding: 3rem 0 1.5rem;
+        }
+
+        .hero-container {
+            padding: 0 1.125rem;
+            gap: 2rem;
+        }
+
+        .hero-status {
+            padding: 0.45rem 0.8rem;
+            font-size: 0.68rem;
+        }
+
+        .hero-heading {
+            font-size: clamp(2.35rem, 10vw, 3.1rem);
+            line-height: 1.05;
+            letter-spacing: -0.07em;
+        }
+
+        .heading-highlight {
+            letter-spacing: -0.06em;
+        }
+
+        .hero-description {
+            margin-top: 1.25rem;
+            font-size: 0.85rem;
+        }
+
+        .hero .hero-actions {
+            gap: 0.6rem;
+            margin-top: 1.5rem;
+        }
+
+        .hero .gradient-btn,
+        .hero .outline-btn {
+            min-height: 2.9rem;
+            padding: 0.4rem 0.75rem;
+            gap: 0.5rem;
+            font-size: 0.72rem;
+        }
+
+        .hero .arrow-icon,
+        .play-icon {
+            width: 1.7rem;
+            height: 1.7rem;
+        }
+
+        .hero-social-proof {
+            gap: 0.8rem;
+            margin-top: 1.75rem;
+        }
+
+        .hero-avatars span {
+            width: 2.1rem;
+            height: 2.1rem;
+            font-size: 0.6rem;
+        }
+
+        .hero-rating strong {
+            font-size: 0.7rem;
+        }
+
+        .hero-rating span {
+            font-size: 0.63rem;
+        }
+
+        .hero-right {
+            min-height: 24rem;
+        }
+
+        .hero-image-wrap {
+            width: 87%;
+            height: 24rem;
+        }
+
+        .hero-image-ring {
+            width: 95%;
+        }
+
+        .hero-orbit-circle {
+            width: 5rem;
+            height: 5rem;
+            left: -1%;
+        }
+
+        .hero-orbit-circle a {
+            width: 2rem;
+            height: 2rem;
+            font-size: 1rem;
+        }
+
+        .hero-orbit-circle span {
+            font-size: 0.32rem;
+        }
+
+        .hero-image-center {
+            width: 2.3rem;
+            height: 2.3rem;
+        }
+
+        .hero-star {
+            font-size: 3rem;
+        }
+
+
+        /* Navigation */
+
+        .nav {
+            min-height: 4.25rem;
+        }
+
+        .talk-btn {
+            padding: 0.5625rem 0.875rem;
+            font-size: clamp(0.75rem, 3.5vw, 0.875rem);
+        }
+
+
+
+        /* About */
+
+        .about-studio {
+            padding: 3.75rem 0;
+        }
+
+        .about-topline {
+            gap: 0.5rem;
+        }
+
+        .about-location {
+            text-align: right;
+            font-size: 0.55rem;
+        }
+
+        .about-main {
+            padding: 3rem 0;
+            gap: 2rem;
+        }
+
+        .about-heading {
+            font-size: clamp(2.45rem, 11vw, 3.4rem);
+            letter-spacing: -0.065em;
+        }
+
+        .about-description {
+            gap: 0.75rem;
+        }
+
+        .about-symbol {
+            font-size: 1.5rem;
+        }
+
+        .about-description-content h3 {
+            font-size: 1.2rem;
+        }
+
+        .about-description-content p {
+            font-size: 0.85rem;
+            line-height: 1.8;
+        }
+
+        .about-bottom {
+            gap: 1.75rem 1rem;
+        }
+
+        .about-stat-number {
+            font-size: 2.5rem;
+        }
+
+        .about-stat p {
+            font-size: 0.72rem;
+        }
+
+        .about-socials {
+        gap: 0.5rem;
     }
 
-    .achievement {
-        min-height: 9rem;
+    .about-socials a {
+        min-height: 2.6rem;
+        padding: 0.55rem 0.7rem;
+        gap: 0.45rem;
+        font-size: 0.68rem;
+    }
+
+    .about-socials a svg {
+        width: 0.9rem;
+        height: 0.9rem;
+    }
+
+        /* Projects */
+
+        .project-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .project-image {
+            aspect-ratio: 16 / 9;
+        }
+
+
+
+        .achievement-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .achievement {
+            min-height: 9rem;
+        }
+
+
+
+        .contact-form {
+            padding: 1.125rem;
+        }
+
+        .form-row {
+            grid-template-columns: 1fr;
+        }
+
+        .contact-form textarea {
+            min-height: 8rem;
+        }
+
+        /* Footer */
+
+        .footer-inner {
+            flex-direction: column;
+        }
+
+        .skills-main-heading {
+            font-size: 1.75rem;
+        }
+
+        .skills-tagline {
+            font-size: 0.95rem;
+        }
+
+        .skills-description p {
+            font-size: 0.84rem;
+        }
+
+        .skill-tabs {
+            gap: 0.4rem;
+        }
+
+        .skill-tab {
+            padding: 0.6rem 0.2rem;
+            font-size: 0.72rem;
+        }
+
+        .work-stack {
+            grid-template-columns: 1fr 1fr;
+            row-gap: 1rem;
+        }
+
+        .stack-item {
+            font-size: 0.88rem;
+        }
+
+        .project-thumbnails {
+            gap: 0.4rem;
+            padding: 0.6rem;
+        }
+
+        .project-thumb {
+            height: 3rem;
+        }
     }
 
 
 
-    .contact-form {
-        padding: 1.125rem;
-    }
+    /* Reduced motion preference */
 
-    .form-row {
-        grid-template-columns: 1fr;
-    }
+    @media (prefers-reduced-motion: reduce) {
 
-    .contact-form textarea {
-        min-height: 8rem;
-    }
+        *,
+        *::before,
+        *::after {
+            scroll-behavior: auto !important;
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
 
-    /* Footer */
-
-    .footer-inner {
-        flex-direction: column;
-    }
-
-    .skills-main-heading {
-        font-size: 1.75rem;
-    }
-
-    .skills-tagline {
-        font-size: 0.95rem;
-    }
-
-    .skills-description p {
-        font-size: 0.84rem;
-    }
-
-    .skill-tabs {
-        gap: 0.4rem;
-    }
-
-    .skill-tab {
-        padding: 0.6rem 0.2rem;
-        font-size: 0.72rem;
-    }
-
-    .work-stack {
-        grid-template-columns: 1fr 1fr;
-        row-gap: 1rem;
-    }
-
-    .stack-item {
-        font-size: 0.88rem;
-    }
-
-    .project-thumbnails {
-        gap: 0.4rem;
-        padding: 0.6rem;
-    }
-
-    .project-thumb {
-        height: 3rem;
-    }
-}
-
-
-
-/* Reduced motion preference */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
-
-    .skill-tab,
-    .stack-item,
-    .stack-icon {
-        transition: none;
-    }
         .skill-tab,
-    .stack-item,
-    .stack-icon {
-        transition: none;
-    }
+        .stack-item,
+        .stack-icon {
+            transition: none;
+        }
+
+        .skill-tab,
+        .stack-item,
+        .stack-icon {
+            transition: none;
+        }
+
         .project-slider,
-    .project-thumbnails {
-        scroll-behavior: auto;
-    }
+        .project-thumbnails {
+            scroll-behavior: auto;
+        }
 
-    .project-nav,
-    .project-thumb {
-        transition: none;
+        .project-nav,
+        .project-thumb {
+            transition: none;
+        }
     }
-}
-
