@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Personal portfolio — web design, development and digital experiences.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/responsive.css">
   <link rel="icon" href="./assets/images/favicon.ico" />
@@ -180,7 +181,8 @@
 
 
             <div class="about-socials">
-              <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/sanjeevkumar-ceo/" aria-label="LinkedIn" target="_blank"
+                rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" fill="currentColor">
                   <path
                     d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.5 18H5.8V9.2h2.7V18ZM7.15 8a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1ZM18.2 18h-2.7v-4.3c0-1.03-.02-2.35-1.43-2.35-1.43 0-1.65 1.12-1.65 2.28V18h-2.7V9.2h2.59v1.2h.04c.36-.68 1.24-1.4 2.55-1.4 2.73 0 3.23 1.8 3.23 4.15V18Z" />
@@ -1704,8 +1706,9 @@
               <span class="contact-detail-label">FIND ME ELSEWHERE</span>
 
               <div class="contact-socials">
-                <a href="#" aria-label="LinkedIn">LinkedIn <span>↗</span></a>
-                <a href="#" aria-label="GitHub">GitHub <span>↗</span></a>
+                <a href="https://www.linkedin.com/in/sanjeevkumar-ceo/" aria-label="LinkedIn">LinkedIn
+                  <span>↗</span></a>
+                <a href="https://github.com/sanjeev-kumarr623" aria-label="GitHub">GitHub <span>↗</span></a>
                 <a href="#" aria-label="X">X / Twitter <span>↗</span></a>
               </div>
             </div>
@@ -1729,29 +1732,45 @@
 
               <div class="form-row">
                 <div class="form-group">
-                  <label for="contact-name">YOUR NAME</label>
+                  <label for="contact-name">FULL NAME</label>
                   <input id="contact-name" name="name" type="text" placeholder="John Doe" required>
                 </div>
 
                 <div class="form-group">
-                  <label for="contact-phone">PHONE NUMBER</label>
-                  <input id="contact-phone" name="phone" type="tel" placeholder="+91 00000 00000" required>
+                  <label for="contact-email">WORK EMAIL</label>
+                  <input id="contact-email" name="email" type="email" placeholder="john@company.com" required>
                 </div>
               </div>
 
               <div class="form-group">
-                <label for="contact-email">EMAIL ADDRESS</label>
-                <input id="contact-email" name="email" type="email" placeholder="john@example.com" required>
+                <label for="contact-company">COMPANY NAME <span>(OPTIONAL)</span></label>
+                <input id="contact-company" name="company" type="text" placeholder="Your company name">
+              </div>
+
+              <div class="form-group">
+                <label for="project-type">PROJECT TYPE</label>
+                <select id="project-type" name="projectType" required>
+                  <option value="" disabled selected>Select a project type</option>
+                  <option value="AI & Business Automation">AI & Business Automation</option>
+                  <option value="Custom Software Development">Custom Software Development</option>
+                  <option value="SaaS & MVP Development">SaaS & MVP Development</option>
+                  <option value="Web & Mobile Applications">Web & Mobile Applications</option>
+                  <option value="eCommerce">eCommerce</option>
+                  <option value="Technology Consulting">Technology Consulting</option>
+                  <option value="IT Outsourcing & Partnerships">IT Outsourcing & Partnerships</option>
+                  <option value="Other">Other</option>
+                </select>
               </div>
 
               <div class="form-group">
                 <label for="contact-message">PROJECT DETAILS</label>
-                <textarea id="contact-message" name="message" placeholder="Tell me a little about your idea..." rows="4"
-                  required></textarea>
+                <textarea id="contact-message" name="message"
+                  placeholder="Tell me a little about your project, goals, and what you're looking to achieve..."
+                  rows="5" required></textarea>
               </div>
 
               <button class="contact-submit" type="submit">
-                <span>Send Message </span>
+                <span>Send Inquiry</span>
                 <span class="submit-arrow">↗</span>
               </button>
 
@@ -1809,8 +1828,8 @@
           </a>
 
           <div class="footer-socials">
-            <a href="#" aria-label="LinkedIn">in</a>
-            <a href="#" aria-label="GitHub">⌘</a>
+            <a href="https://www.linkedin.com/in/sanjeevkumar-ceo/" aria-label="LinkedIn">in</a>
+            <a href="https://github.com/sanjeev-kumarr623" aria-label="GitHub">⌘</a>
             <a href="#" aria-label="X">𝕏</a>
           </div>
         </div>
@@ -1840,6 +1859,403 @@
     </div>
   </footer>
   <!-- Footer End -->
+
+
+
+  <!-- PROJECT INQUIRY POPUP -->
+  <div id="projectPopup" class="project-popup" aria-hidden="true">
+    <div class="popup-overlay"></div>
+
+    <div class="popup-container" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+
+      <button class="popup-close" type="button" aria-label="Close popup">&times;</button>
+
+      <!-- LEFT PANEL -->
+      <div class="popup-left">
+        <div class="popup-glow"></div>
+
+        <div class="popup-left-content">
+          <div class="popup-eyebrow">
+            <span></span> LET'S BUILD SOMETHING
+          </div>
+
+          <h1 id="popupTitle">
+            LET'S CREATE
+            <span>YOUR NEXT BIG IDEA.</span>
+          </h1>
+
+          <p class="popup-description">
+            Have an idea, a challenge, or a project in mind?
+            Let's turn it into something meaningful.
+          </p>
+
+          <div class="popup-benefits">
+            <div class="benefits-heading">
+              <strong>WHAT YOU CAN EXPECT</strong>
+              <span class="free-tag">LET'S TALK</span>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">✳</div>
+              <div>
+                <strong>Thoughtful Project Planning</strong>
+                <p>Understand the right approach for your idea.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">↗</div>
+              <div>
+                <strong>Technology & Cost Clarity</strong>
+                <p>Explore suitable technologies and project scope.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">◷</div>
+              <div>
+                <strong>A Clear Way Forward</strong>
+                <p>Discuss timelines, priorities and next steps.</p>
+              </div>
+            </div>
+          </div>
+
+        
+          <div class="popup-highlights">
+            <div class="highlight-card">
+              <strong>10+</strong>
+              <span>YEARS OF<br>EXPERIENCE</span>
+            </div>
+
+            <div class="highlight-card">
+              <strong>70+</strong>
+              <span>TEAM<br>PROFESSIONALS</span>
+            </div>
+
+            <div class="highlight-card">
+              <strong>2016</strong>
+              <span>THE JOURNEY<br>BEGAN</span>
+            </div>
+          </div>
+
+          <div class="popup-left-footer">
+            <span></span>
+            CREATIVITY <b>×</b> STRATEGY <b>×</b> DEVELOPMENT
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="popup-right">
+
+        <div class="popup-form-header">
+          <h2>TELL ME ABOUT YOUR PROJECT</h2>
+          <p>It only takes a minute.</p>
+        </div>
+
+        <div class="popup-progress">
+          <div class="progress-label">
+            <strong id="stepNumber">Step 1 of 2</strong>
+            <span id="stepDescription">Your details</span>
+          </div>
+          <div class="progress-track">
+            <span id="progressBar"></span>
+          </div>
+        </div>
+
+        <form id="projectInquiryForm">
+
+          <!-- STEP 1 -->
+          <div class="form-step active" id="formStep1">
+
+            <label class="form-label">I'M INTERESTED IN...</label>
+
+            <div class="interest-options">
+              <button type="button" class="interest-chip" data-value="AI & Business Automation">
+                AI Solutions
+              </button>
+
+              <button type="button" class="interest-chip" data-value="Full Stack Development">
+                Web Development
+              </button>
+
+              <button type="button" class="interest-chip" data-value="Custom Software & SaaS">
+                Custom Software
+              </button>
+
+              <button type="button" class="interest-chip" data-value="Ecommerce Development">
+                Ecommerce
+              </button>
+
+              <button type="button" class="interest-chip" data-value="UI/UX & Digital Design">
+                UI/UX Design
+              </button>
+
+              <button type="button" class="interest-chip" data-value="Mobile App Development">
+                Mobile Apps
+              </button>
+
+              <button type="button" class="interest-chip" data-value="Technology Consulting">
+                Consulting
+              </button>
+
+              <button type="button" class="interest-chip" data-value="Other">
+                Other
+              </button>
+            </div>
+
+            <input type="text" id="clientName" placeholder="Your full name" required>
+
+            <div class="input-row">
+              <input type="email" id="clientEmail" placeholder="Email address" required>
+
+              <input type="tel" id="clientPhone" placeholder="Phone number">
+            </div>
+
+            <button type="button" class="popup-primary" id="nextStep">
+              NEXT <span>→</span>
+            </button>
+
+            <div class="popup-security">
+              <span>♙</span>
+              Your details are safe with us. No spam.
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="form-step" id="formStep2">
+
+            <label class="form-label">
+              WHAT DO YOU NEED HELP WITH? *
+            </label>
+
+            <div class="project-options">
+              <button type="button" class="project-chip" data-value="Launch something new">
+                Launch something new
+              </button>
+
+              <button type="button" class="project-chip" data-value="Grow or upgrade an existing project">
+                Grow or upgrade what I have
+              </button>
+
+              <button type="button" class="project-chip" data-value="Fix an existing project">
+                Fix a project that's stuck
+              </button>
+
+              <button type="button" class="project-chip" data-value="Explore ideas and discuss">
+                Not sure yet, let's talk
+              </button>
+            </div>
+
+            <textarea id="projectMessage" placeholder="Tell me a little about your project (optional)"
+              rows="4"></textarea>
+
+            <label class="popup-consent">
+              <input type="checkbox" id="privacyConsent" required>
+              <span>
+                I agree to be contacted regarding my inquiry and understand that my information will be handled
+                appropriately.
+              </span>
+            </label>
+
+            <button type="submit" class="popup-primary">
+              SEND MESSAGE <span>→</span>
+            </button>
+
+            <div class="popup-or">
+              <span></span> OR <span></span>
+            </div>
+
+            <button type="button" class="popup-whatsapp" id="whatsappButton">
+              <span>◉</span> SEND BRIEF ON WHATSAPP
+            </button>
+
+            <p class="whatsapp-note">
+              Your project details will be added to a WhatsApp message.
+              Just tap send.
+            </p>
+
+            <div class="popup-security">
+              <span>♙</span>
+              Your details are safe with us. No spam.
+            </div>
+
+            <button type="button" class="popup-back" id="backStep">
+              ← &nbsp; BACK
+            </button>
+
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+    <!-- PROJECT INQUIRY POPUP -->
+
+
+<!-- Project Details Popup Start -->
+<div class="project-modal" id="projectModal" aria-hidden="true">
+
+    <div class="project-modal-overlay" data-close-modal></div>
+
+    <div class="project-modal-container"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="modalProjectTitle"
+         tabindex="-1">
+
+        <!-- Modal Header -->
+        <div class="project-modal-header">
+            <a href="#" class="modal-brand">S<span>.</span></a>
+
+            <div class="modal-header-right">
+                <span class="modal-label">PROJECT CASE STUDY</span>
+                <button class="modal-close" aria-label="Close project details"
+                        data-close-modal>
+                    &times;
+                </button>
+            </div>
+        </div>
+
+      
+        <div class="project-modal-content" id="projectModalContent">
+
+            <!-- Project Hero -->
+            <section class="modal-hero">
+                <div class="modal-hero-content">
+                    <span class="modal-eyebrow" id="modalCategory">
+                        DIGITAL EXPERIENCE
+                    </span>
+
+                    <h2 id="modalProjectTitle">Project Name<span>.</span></h2>
+
+                    <p id="modalDescription"></p>
+
+                    <div class="modal-meta">
+                        <div>
+                            <span>INDUSTRY</span>
+                            <strong id="modalIndustry"></strong>
+                        </div>
+
+                        <div>
+                            <span>PROJECT TYPE</span>
+                            <strong id="modalType"></strong>
+                        </div>
+
+                        <div>
+                            <span>PLATFORM</span>
+                            <strong id="modalPlatform"></strong>
+                        </div>
+                    </div>
+
+                    <a href="#" id="modalLiveLink" target="_blank"
+                       rel="noopener noreferrer" class="modal-live-link">
+                        Visit Live Website <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="modal-hero-visual">
+                    <div class="modal-image-frame">
+                        <img src="" alt="Project website preview"
+                             id="modalHeroImage">
+                    </div>
+                    <span class="modal-image-caption" id="modalImageCaption">
+                        PROJECT PREVIEW / 01
+                    </span>
+                </div>
+            </section>
+
+            <!-- Project Overview -->
+            <section class="modal-section modal-overview">
+                <div class="modal-section-heading">
+                    <span class="modal-index">01 / OVERVIEW</span>
+                    <h3>The idea behind<br>the project<span>.</span></h3>
+                </div>
+
+                <div class="modal-section-body">
+                    <p id="modalOverview"></p>
+                </div>
+            </section>
+
+            <!-- Challenges -->
+            <section class="modal-section modal-challenges">
+                <div class="modal-section-intro">
+                    <span class="modal-index">02 / THE CHALLENGE</span>
+                    <h3>What needed<br>to be solved<span>.</span></h3>
+                    <p>
+                        Every project comes with its own set of challenges.
+                        Here's what we needed to address.
+                    </p>
+                </div>
+
+                <div class="modal-challenge-list" id="modalChallenges"></div>
+            </section>
+
+            <!-- Solutions -->
+            <section class="modal-section modal-solutions">
+                <div class="modal-section-heading">
+                    <span class="modal-index">03 / OUR APPROACH</span>
+                    <h3>Turning challenges<br>into solutions<span>.</span></h3>
+                </div>
+
+                <div class="modal-solution-grid" id="modalSolutions"></div>
+            </section>
+
+            <!-- Features -->
+            <section class="modal-section modal-features">
+                <div class="modal-section-heading">
+                    <span class="modal-index">04 / WHAT WE BUILT</span>
+                    <h3>Built with purpose.<br>Designed for people<span>.</span></h3>
+                </div>
+
+                <div class="modal-feature-list" id="modalFeatures"></div>
+            </section>
+
+            <!-- Results -->
+            <section class="modal-section modal-results">
+                <div class="modal-section-heading">
+                    <span class="modal-index">05 / THE OUTCOME</span>
+                    <h3>Creating meaningful<br>impact<span>.</span></h3>
+                </div>
+
+                <p class="modal-results-intro" id="modalResultsIntro"></p>
+
+                <div class="modal-results-grid" id="modalResults"></div>
+            </section>
+
+            <!-- Technologies -->
+            <section class="modal-section modal-tech">
+                <div class="modal-section-heading">
+                    <span class="modal-index">06 / TECHNOLOGY</span>
+                    <h3>The tools behind<br>the experience<span>.</span></h3>
+                </div>
+
+                <div class="modal-tech-list" id="modalTechnologies"></div>
+            </section>
+
+            <!-- Footer CTA -->
+            <section class="modal-cta">
+                <span class="modal-index">HAVE SOMETHING IN MIND?</span>
+
+                <h3>Let's build something<br>meaningful<span>.</span></h3>
+
+                <a href="#contact" class="modal-cta-link"
+                   id="modalContactLink">
+                    Start a Conversation <span>↗</span>
+                </a>
+            </section>
+
+        </div>
+
+        <!-- Modal Bottom Bar -->
+        <div class="project-modal-footer">
+            <span>SELECTED WORK / <strong>CASE STUDY</strong></span>
+            <button data-close-modal>Close Project <span>×</span></button>
+        </div>
+
+    </div>
+</div>
+<!-- Project Details Popup End -->
+
 
 
 
