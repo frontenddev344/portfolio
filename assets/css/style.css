@@ -4613,3 +4613,43 @@ main>section:not(.hero) {
         animation-duration: .01ms !important;
     }
 }
+
+/* Form Email Status Start */
+.form-extra {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.form-status {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e8d6d1;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+#popupStatus {
+    margin-top: 14px;
+    text-align: center;
+}
+
+.form-status.success {
+    color: #58c99a;
+}
+
+.form-status.error {
+    color: #ff8a70;
+}
+
+.contact-submit:disabled,
+.popup-primary:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+/* Form Email Status End */

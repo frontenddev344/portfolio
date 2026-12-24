@@ -164,6 +164,54 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 // Footer JS End
 
+// Form Email JS Start
+function showFormStatus(element, type, message) {
+    element.className = "form-status" + (type ? " " + type : "");
+    element.textContent = message;
+}
+
+// Sends a form to send-mail.php. Resolves to true when the email was sent.
+async function sendInquiry(form, data, status) {
+    const button = form.querySelector('button[type="submit"]');
+    if (button.disabled) return false;
+
+    button.disabled = true;
+    showFormStatus(status, "sending", "Sending your message...");
+
+    try {
+        const response = await fetch("send-mail.php", {
+            method: "POST",
+            body: new URLSearchParams(data)
+        });
+        const result = await response.json();
+
+        showFormStatus(status, result.success ? "success" : "error", result.message);
+        return result.success;
+    } catch (error) {
+        showFormStatus(status, "error", "Sorry, your message could not be sent. Please try again later.");
+        return false;
+    } finally {
+        button.disabled = false;
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    const contactForm = document.getElementById("contactForm");
+    if (!contactForm) return;
+
+    contactForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        const data = new FormData(contactForm);
+        data.append("form_type", "contact");
+
+        if (await sendInquiry(contactForm, data, document.getElementById("contactStatus"))) {
+            contactForm.reset();
+        }
+    });
+});
+// Form Email JS End
+
 // Popup JS Start
     (function () {
       const popup = document.getElementById('projectPopup');
@@ -171,7 +219,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const SESSION_KEY = 'projectInquiryPopupDismissed';
 
-           const CONTACT_EMAIL = 'your-email@example.com';
       const WHATSAPP_NUMBER = '91XXXXXXXXXX';
 
       const form = document.getElementById('projectInquiryForm');
@@ -280,6 +327,14 @@ document.addEventListener("DOMContentLoaded", function () {
           showStep(2);
         });
 
+      // Enter on step 1 goes to step 2
+      step1.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' && event.target.tagName === 'INPUT') {
+          event.preventDefault();
+          document.getElementById('nextStep').click();
+        }
+      });
+
       document.getElementById('backStep')
         .addEventListener('click', function () {
           showStep(1);
@@ -330,22 +385,28 @@ document.addEventListener("DOMContentLoaded", function () {
           return;
         }
 
-        if (CONTACT_EMAIL === 'your-email@example.com') {
-          alert('Please configure your contact email in the popup script first.');
-          return;
-        }
+        const status = document.getElementById('popupStatus');
+        data.form_type = 'popup';
+        data.website = document.getElementById('popupWebsite').value;
 
-        const subject = encodeURIComponent('New Project Inquiry - ' + data.name);
-        const body = encodeURIComponent(buildMessage(data));
+        sendInquiry(form, data, status).then(function (sent) {
+          if (!sent) return;
 
-        sessionStorage.setItem(SESSION_KEY, 'true');
+          sessionStorage.setItem(SESSION_KEY, 'true');
+          form.reset();
+          selectedInterest = '';
+          selectedProject = '';
+          form.querySelectorAll('.selected').forEach(function (item) {
+            item.classList.remove('selected');
+          });
 
-        window.location.href =
-          'mailto:' + CONTACT_EMAIL +
-          '?subject=' + subject +
-          '&body=' + body;
-
-        closePopup();
+          // Leave the thank-you message on screen before closing
+          setTimeout(function () {
+            closePopup();
+            showStep(1);
+            showFormStatus(status, '', '');
+          }, 4000);
+        });
       });
 
       document.getElementById('whatsappButton')

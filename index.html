@@ -1666,7 +1666,11 @@
               <p>Fill in the details below and I'll get back to you.</p>
             </div>
 
-            <form class="contact-form" id="contactForm">
+            <form class="contact-form" id="contactForm" action="send-mail.php" method="post">
+
+              <div class="form-extra" aria-hidden="true">
+                <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+              </div>
 
               <div class="form-row">
                 <div class="form-group">
@@ -1711,6 +1715,8 @@
                 <span>Send Inquiry</span>
                 <span class="submit-arrow">↗</span>
               </button>
+
+              <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
 
             </form>
           </div>
@@ -1900,7 +1906,11 @@
           </div>
         </div>
 
-        <form id="projectInquiryForm">
+        <form id="projectInquiryForm" action="send-mail.php" method="post">
+
+          <div class="form-extra" aria-hidden="true">
+            <label>Website <input type="text" name="website" id="popupWebsite" tabindex="-1" autocomplete="off"></label>
+          </div>
 
           <!-- STEP 1 -->
           <div class="form-step active" id="formStep1">
@@ -1998,6 +2008,8 @@
             <button type="submit" class="popup-primary">
               SEND MESSAGE <span>→</span>
             </button>
+
+            <p class="form-status" id="popupStatus" role="status" aria-live="polite"></p>
 
             <div class="popup-or">
               <span></span> OR <span></span>
