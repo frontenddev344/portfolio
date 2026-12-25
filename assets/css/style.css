@@ -158,7 +158,6 @@ main>section:not(.hero) {
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-    font-style: italic;
 }
 
 .section-title {
@@ -275,7 +274,7 @@ main>section:not(.hero) {
     color: var(--color-white);
 
     font-size: clamp(0.8125rem, 1vw, 0.9375rem);
-    font-weight: 700;
+    font-weight: 500;
 
     transition: transform var(--transition);
 }
@@ -2569,8 +2568,18 @@ main>section:not(.hero) {
     border-bottom: 1px solid rgba(245, 238, 235, 0.15);
     transition: color 0.3s ease;
 }
-
-.contact-socials a span {
+.contact-socials a span.icon-text {
+    display: inline-flex;
+    gap:5px;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+.contact-socials  svg{
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+}
+.contact-socials a span.arrow {
     color: #f05a43;
     transition: transform 0.3s ease;
 }
@@ -2648,8 +2657,8 @@ main>section:not(.hero) {
 }
 
 .contact-form label {
-    color: #a99b98;
-    font-size: 10px;
+    color: #f84937;
+    font-size: 15px;
     letter-spacing: 1.5px;
 }
 
@@ -2682,7 +2691,6 @@ main>section:not(.hero) {
     min-height: 110px;
     resize: vertical;
 }
-/* Project Type Dropdown */
 .contact-form select {
   width: 100%;
   padding: 16px 48px 16px 18px;
@@ -2751,17 +2759,6 @@ main>section:not(.hero) {
     align-items: center;
     justify-content: space-between;
     width: max-content;
-    margin-top: 10px;
-    padding: 10px 20px;
-    gap:10px;
-    border: 1px solid #f05a43;
-    border-radius: 3px;
-    background: #f05a43;
-    color: #fff;
-    font-family: inherit;
-    font-size: 13px;
-    cursor: pointer;
-    transition: all 0.3s ease;
 }
 
 .contact-submit:hover {
@@ -2826,7 +2823,11 @@ main>section:not(.hero) {
     padding-bottom: 85px;
 }
 
-/* Brand */
+.footer-socials a svg{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+}
 
 .footer-logo {
     display: inline-block;
@@ -2941,10 +2942,6 @@ main>section:not(.hero) {
     font-weight: 500;
     line-height: 0.95;
     letter-spacing: -5px;
-}
-
-.footer-big-text span {
-    color: #f05a43;
 }
 
 /* Bottom Bar */
@@ -4653,3 +4650,73 @@ main>section:not(.hero) {
     cursor: wait;
 }
 /* Form Email Status End */
+
+
+/* Gradient Buttons & Outline buttons */
+
+.gradient-btn,
+.outline-btn {
+    min-height: 3.55rem;
+    padding: 0.55rem 1.35rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border-radius: var(--radius-full);
+    color: #fff;
+    font-family: var(--font-primary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.gradient-btn {
+    background: linear-gradient(110deg, #ff5938, #e51d35);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 8px 30px rgba(229, 29, 53, 0.2);
+}
+
+.gradient-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 35px rgba(229, 29, 53, 0.35);
+}
+
+.gradient-btn .arrow-icon , .outline-btn .arrow-icon {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff4ef;
+    color: #e52d35;
+    border-radius: 50%;
+    font-size: 1.1rem;
+}
+
+.outline-btn {
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+}
+
+.outline-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 104, 72, 0.5);
+    transform: translateY(-4px);
+}
+
+.gradient-btn .play-icon , .outline-btn .play-icon {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    color: #ffb18e;
+    font-size: 0.7rem;
+}
+.grad-mtop {
+    margin-top: 20px;
+}
+/* Gradient Buttons & Outline buttons */

@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/responsive.css">
   <link rel="icon" href="./assets/images/favicon.ico" />
-  <title>Sanjeev — CEO & Developer</title>
+  <title>Sanjeev — Founder, CEO & Full Stack Developer</title>
 </head>
 
 <body>
@@ -22,7 +22,9 @@
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
         <a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
       </nav>
-      <a class="talk-btn" href="#contact">Let's Talk <span>↗</span></a>
+      <a href="#contact" class="talk-btn open-project-popup">
+        Let's Talk <span>↗</span>
+      </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     </div>
   </header>
@@ -60,14 +62,14 @@
           </p>
 
           <div class="hero-actions">
-            <a class="gradient-btn" href="#projects">
-              Start a project
+            <a class="gradient-btn open-project-popup" href="#contact">
+              Start a Project
               <span class="arrow-icon">↗</span>
             </a>
 
-            <a class="outline-btn" href="#" id="resumeLink">
+            <a class="outline-btn" href="#projects" id="resumeLink">
               <span class="play-icon">▶</span>
-              Watch my showreel
+              View Projects
             </a>
           </div>
 
@@ -97,7 +99,7 @@
 
           <div class="hero-image-overlay"></div>
 
-      
+
           <div class="hero-star">✦</div>
 
         </div>
@@ -821,6 +823,12 @@
             </div>
           </div>
 
+          <div class="grad-mtop">
+            <a class="gradient-btn open-project-popup" href="#contact">
+              Let's Build Something Together
+              <span class="arrow-icon">↗</span>
+            </a>
+          </div>
 
         </div>
 
@@ -1524,7 +1532,7 @@
       <div class="container">
 
         <h2 class="section-title">
-          Career  <span class="highlight-text">Milestones.</span>
+          Career <span class="highlight-text">Milestones.</span>
         </h2>
 
         <div class="achievement-grid">
@@ -1615,7 +1623,7 @@
 
           <h2 class="section-title">
             Have a project in mind?<br>
-            <span class="highlight-text"><em>Let's connect.</em></span>
+            <span class="highlight-text">Let's connect.</span>
           </h2>
 
           <p class="contact-intro">
@@ -1636,7 +1644,7 @@
 
             <div class="contact-detail">
               <span class="contact-detail-label">EMAIL ME AT</span>
-              <a href="mailto:your-email@example.com" class="contact-email">
+              <a href="mailto:core.avology@gmail.com" class="contact-email">
                 core.avology@gmail.com <span>↗</span>
               </a>
             </div>
@@ -1645,9 +1653,18 @@
               <span class="contact-detail-label">FIND ME ELSEWHERE</span>
 
               <div class="contact-socials">
-                <a href="https://www.linkedin.com/in/sanjeevkumar-ceo/" aria-label="LinkedIn">LinkedIn
-                  <span>↗</span></a>
-                <a href="https://github.com/sanjeev-kumarr623" aria-label="GitHub">GitHub <span>↗</span></a>
+                <a href="https://www.linkedin.com/in/sanjeevkumar-ceo/" aria-label="LinkedIn">
+                 <span class="icon-text"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.5 18H5.8V9.2h2.7V18ZM7.15 8a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1ZM18.2 18h-2.7v-4.3c0-1.03-.02-2.35-1.43-2.35-1.43 0-1.65 1.12-1.65 2.28V18h-2.7V9.2h2.59v1.2h.04c.36-.68 1.24-1.4 2.55-1.4 2.73 0 3.23 1.8 3.23 4.15V18Z"></path>
+                </svg> LinkedIn </span>
+                  <span class="arrow">↗</span></a>
+                <a href="https://github.com/sanjeev-kumarr623" aria-label="GitHub">
+                  <span class="icon-text">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.51-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.78 2.13 3.7 1.6.1-.74.39-1.25.71-1.54-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.1-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.28-2.61 5.22-5.1 5.5.4.35.76 1.02.76 2.06v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z">
+                </path>
+              </svg>  GitHub
+                  </span> <span class="arrow">↗</span></a>
               </div>
             </div>
 
@@ -1711,7 +1728,7 @@
                   rows="5" required></textarea>
               </div>
 
-              <button class="contact-submit" type="submit">
+              <button class="contact-submit gradient-btn" type="submit">
                 <span>Send Inquiry</span>
                 <span class="submit-arrow">↗</span>
               </button>
@@ -1772,22 +1789,29 @@
           </a>
 
           <div class="footer-socials">
-            <a href="https://www.linkedin.com/in/sanjeevkumar-ceo/" aria-label="LinkedIn">in</a>
-            <a href="https://github.com/sanjeev-kumarr623" aria-label="GitHub">⌘</a>
+            <a href="https://www.linkedin.com/in/sanjeevkumar-ceo/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.5 18H5.8V9.2h2.7V18ZM7.15 8a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1ZM18.2 18h-2.7v-4.3c0-1.03-.02-2.35-1.43-2.35-1.43 0-1.65 1.12-1.65 2.28V18h-2.7V9.2h2.59v1.2h.04c.36-.68 1.24-1.4 2.55-1.4 2.73 0 3.23 1.8 3.23 4.15V18Z"></path>
+                </svg></a>
+            <a href="https://github.com/sanjeev-kumarr623" aria-label="GitHub"><svg viewBox="0 0 24 24"
+                fill="currentColor">
+                <path
+                  d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.51-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.78 2.13 3.7 1.6.1-.74.39-1.25.71-1.54-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.1-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.28-2.61 5.22-5.1 5.5.4.35.76 1.02.76 2.06v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z">
+                </path>
+              </svg></a>
           </div>
         </div>
 
       </div>
 
-      <div class="footer-big-text">
+      <div class="footer-big-text ">
         LET'S BUILD
-        <span>SOMETHING GREAT.</span>
+        <span class="highlight-text">SOMETHING GREAT.</span>
       </div>
 
       <div class="footer-bottom">
         <span>
           © <span id="year"></span>
-          <strong>Sanjeev Lakhanpal</strong>. All rights reserved.
+          <strong>Sanjeev Kumar</strong>. All rights reserved.
         </span>
 
         <span class="footer-made">
@@ -1813,7 +1837,6 @@
 
       <button class="popup-close" type="button" aria-label="Close popup">&times;</button>
 
-      <!-- LEFT PANEL -->
       <div class="popup-left">
         <div class="popup-glow"></div>
 
@@ -1912,7 +1935,6 @@
             <label>Website <input type="text" name="website" id="popupWebsite" tabindex="-1" autocomplete="off"></label>
           </div>
 
-          <!-- STEP 1 -->
           <div class="form-step active" id="formStep1">
 
             <label class="form-label">I'M INTERESTED IN...</label>
@@ -2066,7 +2088,6 @@
       <!-- Modal Scroll Content -->
       <div class="project-modal-content">
 
-        <!-- Hero -->
         <section class="modal-hero">
           <div class="modal-eyebrow">
             <span>01 / PROJECT OVERVIEW</span>
@@ -2155,7 +2176,6 @@
         </section>
 
 
-        <!-- Challenges -->
         <section class="modal-section modal-dark-section">
           <div class="modal-eyebrow">
             <span>03 / THE CHALLENGE</span>
@@ -2203,7 +2223,6 @@
         </section>
 
 
-        <!-- Solutions -->
         <section class="modal-section">
           <div class="modal-eyebrow">
             <span>04 / THE SOLUTION</span>
@@ -2264,8 +2283,6 @@
           </div>
         </section>
 
-
-        <!-- Results -->
         <section class="modal-section modal-results-section">
           <div class="modal-eyebrow">
             <span>05 / THE IMPACT</span>
@@ -2312,8 +2329,6 @@
           </div>
         </section>
 
-
-        <!-- Gallery -->
         <section class="modal-section">
           <div class="modal-eyebrow">
             <span>06 / PROJECT SHOWCASE</span>

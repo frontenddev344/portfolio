@@ -213,42 +213,50 @@ document.addEventListener("DOMContentLoaded", function () {
 // Form Email JS End
 
 // Popup JS Start
-    (function () {
-      const popup = document.getElementById('projectPopup');
-      if (!popup) return;
+(function () {
+    const popup = document.getElementById('projectPopup');
+    if (!popup) return;
 
-      const SESSION_KEY = 'projectInquiryPopupDismissed';
+    const SESSION_KEY = 'projectInquiryPopupDismissed';
 
-      const WHATSAPP_NUMBER = '91XXXXXXXXXX';
+    const WHATSAPP_NUMBER = '91XXXXXXXXXX';
 
-      const form = document.getElementById('projectInquiryForm');
-      const step1 = document.getElementById('formStep1');
-      const step2 = document.getElementById('formStep2');
+    const form = document.getElementById('projectInquiryForm');
+    const step1 = document.getElementById('formStep1');
+    const step2 = document.getElementById('formStep2');
 
-      const progress = document.getElementById('progressBar');
-      const stepNumber = document.getElementById('stepNumber');
-      const stepDescription = document.getElementById('stepDescription');
+    const progress = document.getElementById('progressBar');
+    const stepNumber = document.getElementById('stepNumber');
+    const stepDescription = document.getElementById('stepDescription');
 
-      let selectedInterest = '';
-      let selectedProject = '';
+    let selectedInterest = '';
+    let selectedProject = '';
 
-      function closePopup() {
+    function closePopup() {
         popup.classList.remove('visible');
         popup.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
 
         sessionStorage.setItem(SESSION_KEY, 'true');
-      }
+    }
 
-      function openPopup() {
-        if (sessionStorage.getItem(SESSION_KEY)) return;
+    function openPopup(force = false) {
+        if (!force && sessionStorage.getItem(SESSION_KEY)) return;
 
         popup.classList.add('visible');
         popup.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
-      }
+    }
 
-      function showStep(number) {
+    document.querySelectorAll('.open-project-popup').forEach(function (button) {
+        button.addEventListener('click', function (event) {
+            event.preventDefault();
+            openPopup(true);
+        });
+    });
+
+
+    function showStep(number) {
         const isFirst = number === 1;
 
         step1.classList.toggle('active', isFirst);
@@ -258,131 +266,131 @@ document.addEventListener("DOMContentLoaded", function () {
 
         stepNumber.textContent = 'Step ' + number + ' of 2';
         stepDescription.textContent = isFirst
-          ? 'Your details'
-          : 'Your project';
-      }
+            ? 'Your details'
+            : 'Your project';
+    }
 
-      
-      if (!sessionStorage.getItem(SESSION_KEY)) {
+
+    if (!sessionStorage.getItem(SESSION_KEY)) {
         setTimeout(openPopup, 5000);
-      }
+    }
 
-  
-      popup.querySelector('.popup-close')
+
+    popup.querySelector('.popup-close')
         .addEventListener('click', closePopup);
 
-      popup.querySelector('.popup-overlay')
+    popup.querySelector('.popup-overlay')
         .addEventListener('click', closePopup);
 
-      document.addEventListener('keydown', function (event) {
+    document.addEventListener('keydown', function (event) {
         if (event.key === 'Escape' &&
-          popup.classList.contains('visible')) {
-          closePopup();
+            popup.classList.contains('visible')) {
+            closePopup();
         }
-      });
+    });
 
-      // Select service interests
-      document.querySelectorAll('.interest-chip')
+    // Select service interests
+    document.querySelectorAll('.interest-chip')
         .forEach(function (button) {
-          button.addEventListener('click', function () {
-            document.querySelectorAll('.interest-chip')
-              .forEach(function (item) {
-                item.classList.remove('selected');
-              });
+            button.addEventListener('click', function () {
+                document.querySelectorAll('.interest-chip')
+                    .forEach(function (item) {
+                        item.classList.remove('selected');
+                    });
 
-            button.classList.add('selected');
-            selectedInterest = button.dataset.value;
-          });
+                button.classList.add('selected');
+                selectedInterest = button.dataset.value;
+            });
         });
 
-   
-      document.querySelectorAll('.project-chip')
-        .forEach(function (button) {
-          button.addEventListener('click', function () {
-            document.querySelectorAll('.project-chip')
-              .forEach(function (item) {
-                item.classList.remove('selected');
-              });
 
-            button.classList.add('selected');
-            selectedProject = button.dataset.value;
-          });
+    document.querySelectorAll('.project-chip')
+        .forEach(function (button) {
+            button.addEventListener('click', function () {
+                document.querySelectorAll('.project-chip')
+                    .forEach(function (item) {
+                        item.classList.remove('selected');
+                    });
+
+                button.classList.add('selected');
+                selectedProject = button.dataset.value;
+            });
         });
 
-      // Step 1 validation
-      document.getElementById('nextStep')
+    // Step 1 validation
+    document.getElementById('nextStep')
         .addEventListener('click', function () {
 
-          const name = document.getElementById('clientName');
-          const email = document.getElementById('clientEmail');
+            const name = document.getElementById('clientName');
+            const email = document.getElementById('clientEmail');
 
-          if (!selectedInterest) {
-            alert('Please select a service you are interested in.');
-            return;
-          }
+            if (!selectedInterest) {
+                alert('Please select a service you are interested in.');
+                return;
+            }
 
-          if (!name.reportValidity()) return;
-          if (!email.reportValidity()) return;
+            if (!name.reportValidity()) return;
+            if (!email.reportValidity()) return;
 
-          showStep(2);
+            showStep(2);
         });
 
-      // Enter on step 1 goes to step 2
-      step1.addEventListener('keydown', function (event) {
+    // Enter on step 1 goes to step 2
+    step1.addEventListener('keydown', function (event) {
         if (event.key === 'Enter' && event.target.tagName === 'INPUT') {
-          event.preventDefault();
-          document.getElementById('nextStep').click();
+            event.preventDefault();
+            document.getElementById('nextStep').click();
         }
-      });
+    });
 
-      document.getElementById('backStep')
+    document.getElementById('backStep')
         .addEventListener('click', function () {
-          showStep(1);
+            showStep(1);
         });
 
-      function getProjectDetails() {
+    function getProjectDetails() {
         return {
-          name: document.getElementById('clientName').value.trim(),
-          email: document.getElementById('clientEmail').value.trim(),
-          phone: document.getElementById('clientPhone').value.trim(),
-          interest: selectedInterest,
-          project: selectedProject,
-          message: document.getElementById('projectMessage').value.trim()
+            name: document.getElementById('clientName').value.trim(),
+            email: document.getElementById('clientEmail').value.trim(),
+            phone: document.getElementById('clientPhone').value.trim(),
+            interest: selectedInterest,
+            project: selectedProject,
+            message: document.getElementById('projectMessage').value.trim()
         };
-      }
+    }
 
-      function buildMessage(data) {
+    function buildMessage(data) {
         return [
-          'New Project Inquiry',
-          '',
-          'Name: ' + data.name,
-          'Email: ' + data.email,
-          'Phone: ' + (data.phone || 'Not provided'),
-          'Interested in: ' + data.interest,
-          'Project type: ' + data.project,
-          'Message: ' + (data.message || 'Not provided')
+            'New Project Inquiry',
+            '',
+            'Name: ' + data.name,
+            'Email: ' + data.email,
+            'Phone: ' + (data.phone || 'Not provided'),
+            'Interested in: ' + data.interest,
+            'Project type: ' + data.project,
+            'Message: ' + (data.message || 'Not provided')
         ].join('\n');
-      }
+    }
 
-      form.addEventListener('submit', function (event) {
+    form.addEventListener('submit', function (event) {
         event.preventDefault();
 
         if (!selectedProject) {
-          alert('Please select what you need help with.');
-          return;
+            alert('Please select what you need help with.');
+            return;
         }
 
         if (!document.getElementById('privacyConsent').checked) {
-          alert('Please accept the consent checkbox.');
-          return;
+            alert('Please accept the consent checkbox.');
+            return;
         }
 
         const data = getProjectDetails();
 
         if (!data.name || !data.email) {
-          showStep(1);
-          alert('Please complete your contact details.');
-          return;
+            showStep(1);
+            alert('Please complete your contact details.');
+            return;
         }
 
         const status = document.getElementById('popupStatus');
@@ -390,61 +398,61 @@ document.addEventListener("DOMContentLoaded", function () {
         data.website = document.getElementById('popupWebsite').value;
 
         sendInquiry(form, data, status).then(function (sent) {
-          if (!sent) return;
+            if (!sent) return;
 
-          sessionStorage.setItem(SESSION_KEY, 'true');
-          form.reset();
-          selectedInterest = '';
-          selectedProject = '';
-          form.querySelectorAll('.selected').forEach(function (item) {
-            item.classList.remove('selected');
-          });
+            sessionStorage.setItem(SESSION_KEY, 'true');
+            form.reset();
+            selectedInterest = '';
+            selectedProject = '';
+            form.querySelectorAll('.selected').forEach(function (item) {
+                item.classList.remove('selected');
+            });
 
-          // Leave the thank-you message on screen before closing
-          setTimeout(function () {
-            closePopup();
-            showStep(1);
-            showFormStatus(status, '', '');
-          }, 4000);
+            // Leave the thank-you message on screen before closing
+            setTimeout(function () {
+                closePopup();
+                showStep(1);
+                showFormStatus(status, '', '');
+            }, 4000);
         });
-      });
+    });
 
-      document.getElementById('whatsappButton')
+    document.getElementById('whatsappButton')
         .addEventListener('click', function () {
 
-          if (!selectedProject) {
-            alert('Please select what you need help with.');
-            return;
-          }
+            if (!selectedProject) {
+                alert('Please select what you need help with.');
+                return;
+            }
 
-          if (!document.getElementById('privacyConsent').checked) {
-            alert('Please accept the consent checkbox.');
-            return;
-          }
+            if (!document.getElementById('privacyConsent').checked) {
+                alert('Please accept the consent checkbox.');
+                return;
+            }
 
-          const data = getProjectDetails();
+            const data = getProjectDetails();
 
-          if (!data.name || !data.email) {
-            showStep(1);
-            alert('Please complete your contact details.');
-            return;
-          }
+            if (!data.name || !data.email) {
+                showStep(1);
+                alert('Please complete your contact details.');
+                return;
+            }
 
-          if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
-            alert('Please configure your WhatsApp number in the popup script first.');
-            return;
-          }
+            if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
+                alert('Please configure your WhatsApp number in the popup script first.');
+                return;
+            }
 
-          const message = encodeURIComponent(buildMessage(data));
-          const url = 'https://wa.me/' + WHATSAPP_NUMBER +
-            '?text=' + message;
+            const message = encodeURIComponent(buildMessage(data));
+            const url = 'https://wa.me/' + WHATSAPP_NUMBER +
+                '?text=' + message;
 
-          sessionStorage.setItem(SESSION_KEY, 'true');
-          closePopup();
-          window.open(url, '_blank', 'noopener,noreferrer');
+            sessionStorage.setItem(SESSION_KEY, 'true');
+            closePopup();
+            window.open(url, '_blank', 'noopener,noreferrer');
         });
 
-    })();
+})();
 // Popup JS End
 
 
@@ -720,7 +728,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
- 
+
 
     function loadProject(project) {
 
