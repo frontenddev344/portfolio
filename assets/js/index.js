@@ -254,8 +254,6 @@ document.addEventListener("DOMContentLoaded", function () {
             openPopup(true);
         });
     });
-
-
     function showStep(number) {
         const isFirst = number === 1;
 
@@ -458,7 +456,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 //   Peoject Modal JS Start
-
 document.addEventListener("DOMContentLoaded", function () {
 
     const modal = document.getElementById("projectModal");
@@ -471,135 +468,524 @@ document.addEventListener("DOMContentLoaded", function () {
     let lastFocusedElement = null;
 
 
-    const projects = {
+const projects = {
 
         booster: {
-            title: "Booster",
-            category: "DIGITAL EXPERIENCE · WEB DESIGN",
-            description: "A bold digital experience designed to bring the brand's identity to life through a clean, engaging and responsive interface.",
-
+            title: "Booostr",
+            category: "SAAS PLATFORM · WEB DESIGN",
+            description: "An all-in-one, $0/year software platform built to help booster clubs, PTOs, and small nonprofits manage contacts, finances, fundraising, and communications in one connected place.",
             liveUrl: "https://booostr.co/",
-
-            type: "Web Design & Development",
-            industry: "Digital Experience",
+            type: "Web Platform & Marketing Site",
+            industry: "Nonprofit & Community SaaS",
             role: "Design & Development",
-            technology: "HTML, CSS, JavaScript",
-
-            mainImage: "https://placehold.co/1400x750/1c1114/fff4ef?text=Booster+Website",
-
-            about: "The project focused on creating a distinctive online experience that communicates the brand's identity through thoughtful design, clear messaging and intuitive navigation.",
-
-            goal: "Create a modern, responsive and engaging digital presence that communicates the brand effectively.",
-
+            technology: "WordPress, Bootstrap 5, jQuery, Cloudflare, Stripe",
+            mainImage: "./assets/images/booster-desktop.png",
+            about: "Booostr replaces fragmented, expensive software subscriptions—like separate email, form, CRM, and e-commerce tools—with a single connected ecosystem tailored for booster clubs, PTOs, and membership organizations.",
+            goal: "Clearly communicate Booostr's all-in-one value proposition, highlight zero-fee pricing and free migration, and drive nonprofit sign-ups.",
             challenges: [
                 {
-                    title: "Inconsistent Experience",
-                    description: "Creating a consistent visual experience across different sections and devices."
+                    title: "Communicating Multi-Tool Value",
+                    description: "Explaining how one platform replaces dozens of disconnected tools without overwhelming volunteer-led teams."
                 },
                 {
-                    title: "User Engagement",
-                    description: "Making information easier to discover through a clear content structure."
+                    title: "Building Instant Trust",
+                    description: "Reassuring budget-conscious nonprofits that there are no hidden fees, contracts, or complex setup hurdles."
                 },
                 {
-                    title: "Responsive Experience",
-                    description: "Ensuring the experience works smoothly across desktop, tablet and mobile."
+                    title: "Clear Feature Discovery",
+                    description: "Organizing CRM, fundraising, online sales, Point of Sale, and financial tools into a scannable layout."
                 },
                 {
-                    title: "Performance & Usability",
-                    description: "Building an experience that feels smooth, intuitive and easy to navigate."
+                    title: "Cross-Device Accessibility",
+                    description: "Ensuring busy club officers can explore the platform and get started seamlessly on desktop or mobile."
                 }
             ],
-
             solutions: [
                 {
-                    title: "Strategic Design Approach",
-                    description: "Created a clear visual direction with consistent typography, spacing and content hierarchy."
+                    title: "Before-and-After Storytelling",
+                    description: "Contrasted fragmented manual workflows against Booostr's connected, automated platform."
                 },
                 {
-                    title: "Improved User Experience",
-                    description: "Organized content and navigation to make important information easier to find."
+                    title: "Tool-Replacement Breakdown",
+                    description: "Showcased real cost savings and canceled subscriptions to make the $0/year model immediately tangible."
                 },
                 {
-                    title: "Responsive Development",
-                    description: "Adapted layouts and interactions for different screen sizes and devices."
+                    title: "Conversion-Focused Structure",
+                    description: "Paired social proof, growth metrics, and clear 'Start for Free' calls to action across key sections."
                 },
                 {
-                    title: "Optimized Implementation",
-                    description: "Focused on clean implementation, maintainability and smooth interactions."
+                    title: "Responsive Frontend Execution",
+                    description: "Built a clean, fast-loading interface that adapts smoothly across desktop, tablet, and mobile screens."
                 }
             ],
-
             results: [
                 {
-                    title: "Stronger Brand Identity",
-                    description: "A consistent digital experience that communicates the brand's identity."
+                    title: "Clearer Value Proposition",
+                    description: "Nonprofits immediately understand how Booostr consolidates their entire software stack."
                 },
                 {
-                    title: "Improved Usability",
-                    description: "A clearer structure that helps visitors navigate the experience."
+                    title: "Higher Onboarding Confidence",
+                    description: "Prominent free setup, migration, and live support messaging lowers friction for new sign-ups."
                 },
                 {
-                    title: "Responsive Experience",
-                    description: "An interface designed to work across multiple devices."
+                    title: "Streamlined Navigation",
+                    description: "Visitors can explore platform tools, the Nonprofit Index, and customer stories effortlessly."
                 },
                 {
-                    title: "Scalable Foundation",
-                    description: "A flexible digital foundation ready for future improvements."
+                    title: "Scalable Digital Foundation",
+                    description: "A structured web presence built to support ongoing feature launches and community growth."
                 }
             ],
-
             gallery: [
-                "https://placehold.co/1400x700/1c1114/fff4ef?text=Booster+Homepage",
-                "https://placehold.co/900x600/1c1114/fff4ef?text=Booster+Inner+Page",
-                "https://placehold.co/900x600/1c1114/fff4ef?text=Booster+Mobile"
+                "./assets/images/booster-desktop.png",
+                "./assets/images/booster-mobile.png"
             ],
-
-            services: [
-                "Web Design",
-                "Frontend Development",
-                "Responsive Design",
-                "UI/UX"
-            ],
-
-            stack: [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "Figma"
-            ]
+            services: ["Web Design", "WordPress Development", "Responsive Design", "UI/UX"],
+            stack: ["WordPress", "Bootstrap 5", "jQuery", "Cloudflare", "Stripe", "Yoast SEO", "Google Analytics 4", "Font Awesome"]
         },
 
         lorenai: {
             title: "Loren AI",
-            category: "BRANDING · WEB DEVELOPMENT",
-            description: "A thoughtful web experience combining clear communication, distinctive visuals and intuitive navigation.",
-            liveUrl: "#",
-            type: "Web Development",
-            industry: "Technology",
+            category: "AI AUTOMATION · WEB DEVELOPMENT",
+            description: "A modern web presence for an AI voice agent platform that answers calls, books appointments, and serves customers 24/7 through a done-for-you automation marketplace.",
+            liveUrl: "https://ai-loren.com/",
+            type: "SaaS & AI Platform Website",
+            industry: "Artificial Intelligence & Automation",
             role: "Design & Development",
-            technology: "HTML, CSS, JavaScript",
-            mainImage: "https://placehold.co/1400x750/1c1114/fff4ef?text=Loren+AI",
-            about: "A digital experience focused on communicating the brand's offering through a clear and engaging online presence.",
-            goal: "Create a distinctive digital experience with intuitive navigation and responsive layouts.",
+            technology: "React, Supabase, ElevenLabs, HighLevel, Stripe",
+            mainImage: "./assets/images/lorenai-desktop.png",
+            about: "Loren AI equips businesses with 24/7 AI voice agents and a marketplace of done-for-you automations under a single membership—eliminating missed calls and manual booking bottlenecks.",
+            goal: "Present complex AI voice and automation capabilities in a clear, trustworthy, and conversion-ready web experience.",
             challenges: [
-                { title: "Brand Communication", description: "Presenting the brand's message in a clear and engaging way." },
-                { title: "Visual Consistency", description: "Maintaining a consistent visual language across the website." }
+                {
+                    title: "Demystifying AI Voice Agents",
+                    description: "Explaining how automated voice agents handle real customer calls and appointment scheduling naturally."
+                },
+                {
+                    title: "Marketplace Clarity",
+                    description: "Showing how one membership unlocks a full suite of done-for-you AI tools without visual clutter."
+                },
+                {
+                    title: "Distinctive Tech Identity",
+                    description: "Standing out in a crowded AI market with sharp visuals and a cohesive brand language."
+                },
+                {
+                    title: "Mobile Readability",
+                    description: "Keeping product explanations and conversion paths crisp and intuitive on smaller screens."
+                }
             ],
             solutions: [
-                { title: "Visual Direction", description: "Developed a cohesive visual approach aligned with the brand." },
-                { title: "Responsive Development", description: "Created adaptable layouts for different devices." }
+                {
+                    title: "Focused Visual Direction",
+                    description: "Crafted a sleek, modern aesthetic aligned with cutting-edge voice AI and business automation."
+                },
+                {
+                    title: "Benefit-Led Messaging",
+                    description: "Structured sections around tangible business outcomes: 24/7 call handling, instant booking, and time saved."
+                },
+                {
+                    title: "Intuitive Navigation",
+                    description: "Organized platform features and membership details so prospects reach key information in fewer clicks."
+                },
+                {
+                    title: "Responsive Implementation",
+                    description: "Built fluid, performance-tuned layouts for seamless browsing across all devices."
+                }
             ],
             results: [
-                { title: "Clear Communication", description: "A more structured way to communicate the brand's offering." },
-                { title: "Consistent Experience", description: "A unified visual experience across website sections." }
+                {
+                    title: "Sharper Brand Positioning",
+                    description: "A cohesive digital presence that positions Loren AI as a reliable business automation partner."
+                },
+                {
+                    title: "Clearer Product Understanding",
+                    description: "Visitors quickly grasp how AI voice agents and the automation marketplace work together."
+                },
+                {
+                    title: "Consistent Cross-Device UX",
+                    description: "Smooth layout transitions and readable typography across desktop and mobile."
+                },
+                {
+                    title: "Growth-Ready Structure",
+                    description: "A modular frontend ready to showcase new AI agents and marketplace additions."
+                }
             ],
             gallery: [
-                "https://placehold.co/1400x700/1c1114/fff4ef?text=Loren+AI+Homepage",
-                "https://placehold.co/900x600/1c1114/fff4ef?text=Loren+AI+Desktop",
-                "https://placehold.co/900x600/1c1114/fff4ef?text=Loren+AI+Mobile"
+                "./assets/images/lorenai-desktop.png",
+                "./assets/images/lorenai-mobile.png"
             ],
-            services: ["Branding", "Web Design", "Frontend Development"],
-            stack: ["HTML", "CSS", "JavaScript", "Figma"]
+            services: ["Branding", "Web Design", "Frontend Development", "UI/UX"],
+            stack: ["React", "Supabase", "ElevenLabs", "HighLevel", "Stripe", "Cloudflare", "LeadConnector", "Vimeo"]
+        },
+
+        c1nfragrance: {
+            title: "CN1 Fragrance",
+            category: "E-COMMERCE · UI/UX DESIGN",
+            description: "An affordable-luxury fragrance storefront showcasing designer-inspired perfumes with refined visual hierarchy and effortless product discovery.",
+            liveUrl: "https://www.cn1fragrance.com/",
+            type: "E-Commerce Storefront",
+            industry: "Fragrance & Beauty",
+            role: "UI/UX Design & Development",
+            technology: "Shopify, jQuery, Klaviyo, Judge.me, RevenueHunt",
+            mainImage: "./assets/images/c1n-fragrance-desktop.png",
+            about: "CN1 Fragrance delivers high-quality perfumes inspired by luxury designer scents at accessible prices. The storefront needed to feel elevated and editorial while making scent exploration simple.",
+            goal: "Deliver a luxury-inspired shopping experience that highlights fragrance notes, builds buyer confidence, and converts mobile and desktop shoppers.",
+            challenges: [
+                {
+                    title: "Affordable Luxury Balance",
+                    description: "Conveying high-end fragrance appeal while clearly communicating budget-friendly value."
+                },
+                {
+                    title: "Scent Storytelling Online",
+                    description: "Helping shoppers choose fragrances without smelling them by presenting notes and impressions clearly."
+                },
+                {
+                    title: "Visual Hierarchy",
+                    description: "Balancing rich product imagery with pricing, collections, and quick-shop actions."
+                },
+                {
+                    title: "Mobile Shopping Experience",
+                    description: "Ensuring fast browsing and frictionless checkout for mobile-first beauty shoppers."
+                }
+            ],
+            solutions: [
+                {
+                    title: "Editorial Storefront Layout",
+                    description: "Used clean typography, generous spacing, and sharp product framing to elevate brand perception."
+                },
+                {
+                    title: "Scannable Product Pages",
+                    description: "Structured fragrance profiles, scent notes, and purchase options for quick decision-making."
+                },
+                {
+                    title: "Streamlined Collection Browsing",
+                    description: "Simplified navigation so shoppers can explore inspired-by collections effortlessly."
+                },
+                {
+                    title: "Responsive Optimization",
+                    description: "Tuned image loading and touch-friendly controls for smooth mobile shopping."
+                }
+            ],
+            results: [
+                {
+                    title: "Elevated Brand Perception",
+                    description: "A polished storefront that reflects the luxury quality of the fragrance collection."
+                },
+                {
+                    title: "Easier Scent Discovery",
+                    description: "Clear product structure helps customers compare fragrances and find their match faster."
+                },
+                {
+                    title: "Seamless Mobile UX",
+                    description: "Consistent, responsive layouts that support browsing and checkout on any device."
+                },
+                {
+                    title: "Stronger Conversion Path",
+                    description: "Reduced friction from landing page to add-to-cart."
+                }
+            ],
+            gallery: [
+                "./assets/images/c1n-fragrance-desktop.png",
+                "./assets/images/c1n-fragrance-mobile.png"
+            ],
+            services: ["UI/UX Design", "Shopify Development", "E-Commerce Optimization", "Responsive Design"],
+            stack: ["Shopify", "jQuery", "Klaviyo", "Judge.me", "RevenueHunt", "Shopify Pay", "PayPal", "Google Tag Manager"]
+        },
+
+        pullpatch: {
+            title: "Pull Patch",
+            category: "E-COMMERCE · AI CUSTOMIZER",
+            description: "A conversion-focused Shopify storefront featuring an interactive AI Patch Creator where shoppers prompt, preview, revise, and order custom 3\" × 2\" VELCRO®-compatible patches.",
+            liveUrl: "https://pullpatch.com/collections/ai-generated/products/customizable-ai-patch-removable",
+            type: "E-Commerce & Custom Product Flow",
+            industry: "Custom Apparel & Accessories",
+            role: "Web Design & Development",
+            technology: "Shopify, Supabase, jQuery, Handlebars, Zepto Personalizer",
+            mainImage: "./assets/images/pullpatch-desktop.png",
+            about: "Pull Patch lets customers turn any idea into a rugged, 3\" × 2\" removable hook-and-loop patch. The AI Custom Patch experience brings a 'Think It. Type It. Patch It.' workflow directly into the product page.",
+            goal: "Make AI-powered patch creation, live previewing, and backing selection intuitive so visitors move smoothly from prompt to checkout.",
+            challenges: [
+                {
+                    title: "Interactive Customization UX",
+                    description: "Guiding shoppers through prompting, previewing, revising, and approving an AI-generated patch design."
+                },
+                {
+                    title: "Backing & Variant Clarity",
+                    description: "Presenting optional loop backings (magnetic, sticker, iron-on, sew-on) without cluttering the buy box."
+                },
+                {
+                    title: "Product Spec Communication",
+                    description: "Clearly highlighting 3\" × 2\" sizing, merrow edges, and VELCRO® hook compatibility."
+                },
+                {
+                    title: "Mobile Customizer Usability",
+                    description: "Keeping the prompt-and-preview experience fast and thumb-friendly on mobile devices."
+                }
+            ],
+            solutions: [
+                {
+                    title: "Guided Creation Flow",
+                    description: "Structured the prompt, preview, and approval steps into a clean, linear customization journey."
+                },
+                {
+                    title: "Clean Option Selectors",
+                    description: "Organized optional backings and add-ons clearly to boost average order value without confusion."
+                },
+                {
+                    title: "Conversion-First Layout",
+                    description: "Placed live previews, pricing, reviews, and primary CTAs prominently above the fold."
+                },
+                {
+                    title: "Consistent Brand Language",
+                    description: "Maintained bold, playful typography and cohesive styling across custom and standard collections."
+                }
+            ],
+            results: [
+                {
+                    title: "Frictionless Customization",
+                    description: "Shoppers can generate, refine, and approve a one-of-a-kind patch in minutes."
+                },
+                {
+                    title: "Clearer Upsell Experience",
+                    description: "Optional magnetic, sticker, iron-on, and sew-on backings are easy to understand and add."
+                },
+                {
+                    title: "Stronger Mobile Conversion",
+                    description: "Responsive controls keep the customizer smooth on phones and tablets."
+                },
+                {
+                    title: "Cohesive Storefront",
+                    description: "A unified visual system that scales across thousands of patch designs."
+                }
+            ],
+            gallery: [
+                "./assets/images/pullpatch-desktop.png",
+                "./assets/images/pullpatch-mobile.png"
+            ],
+            services: ["E-Commerce Design", "Shopify Development", "UX Optimization", "Responsive Design"],
+            stack: ["Shopify", "Supabase", "jQuery", "Handlebars", "Slick JS", "Zepto Personalizer", "Klaviyo", "Upcart", "Judge.me"]
+        },
+
+        oneproperty: {
+            title: "One Property Market",
+            category: "AI REAL ESTATE · WEB PLATFORM",
+            description: "An AI operating system for real estate teams—uniting AI voice agents, CRM, Deal Match, CUE valuations, and deal tools in one distinctive digital platform.",
+            liveUrl: "https://1propertymarket.com/",
+            type: "Web Platform & Brand Experience",
+            industry: "Real Estate Technology (PropTech)",
+            role: "Creative Direction & Development",
+            technology: "React, Supabase, Cloudflare, Google Cloud, WebAuthn",
+            mainImage: "./assets/images/oneproperty-desktop.png",
+            about: "1PropertyMarket (1PM) positions itself as an AI-powered operating system for modern real estate teams, combining lead-handling voice agents, CRM workflows, Deal Match, and CUE property valuations.",
+            goal: "Build a bold, authoritative digital presence that communicates the power of an all-in-one AI real estate platform and drives team onboarding.",
+            challenges: [
+                {
+                    title: "Complex Platform Scope",
+                    description: "Presenting AI voice agents, CRM, Deal Match, and CUE valuations as one cohesive system."
+                },
+                {
+                    title: "PropTech Differentiation",
+                    description: "Standing apart from traditional real estate sites with a forward-looking, high-impact visual identity."
+                },
+                {
+                    title: "Information Density",
+                    description: "Balancing deep product capabilities with clean, scannable storytelling for busy real estate teams."
+                },
+                {
+                    title: "Responsive Polish",
+                    description: "Delivering crisp typography and purposeful interactions across desktop and mobile."
+                }
+            ],
+            solutions: [
+                {
+                    title: "Bold Creative Direction",
+                    description: "Paired strong imagery and expressive typography to convey innovation and market authority."
+                },
+                {
+                    title: "Modular Feature Showcase",
+                    description: "Organized core tools—voice agents, CRM, Deal Match, and valuations—into digestible sections."
+                },
+                {
+                    title: "Purposeful Interactions",
+                    description: "Added smooth transitions and clear visual cues to guide visitors through the platform story."
+                },
+                {
+                    title: "Cross-Device Architecture",
+                    description: "Engineered responsive grids that keep complex product messaging legible on every screen."
+                }
+            ],
+            results: [
+                {
+                    title: "Distinctive Market Identity",
+                    description: "A memorable, modern PropTech brand presence built for growth."
+                },
+                {
+                    title: "Clearer Platform Narrative",
+                    description: "Real estate teams quickly see how 1PropertyMarket unifies their lead and deal workflows."
+                },
+                {
+                    title: "Seamless Browsing",
+                    description: "Fast, responsive performance across desktop, tablet, and mobile devices."
+                },
+                {
+                    title: "Scalable Foundation",
+                    description: "Structured to expand easily with new AI features, onboarding flows, and case studies."
+                }
+            ],
+            gallery: [
+                "./assets/images/oneproperty-desktop.png",
+                "./assets/images/oneproperty-mobile.png"
+            ],
+            services: ["Creative Direction", "Web Design", "Frontend Development", "UI/UX"],
+            stack: ["React", "Supabase", "Cloudflare", "Google Cloud", "WebAuthn", "Lead Fusion", "Facebook Pixel", "JSON-LD"]
+        },
+
+        growingwild: {
+            title: "Growing Wild",
+            category: "LOCAL E-COMMERCE · UI/UX DESIGN",
+            description: "A warm, user-centred website for a beloved Manhattan Beach florist with over 30 years of heritage, highlighting custom floral design, weddings, events, and same-day local delivery.",
+            liveUrl: "https://growingwildmanhattanbeach.com/",
+            type: "Local Business & E-Commerce Website",
+            industry: "Floral Design & Local Retail",
+            role: "Product Design & UI/UX",
+            technology: "Shopify, Zapiet, Omnisend, Gorgias, Cloudflare",
+            mainImage: "./assets/images/growingwild-desktop.png",
+            about: "Growing Wild has served Manhattan Beach for over 30 years with artisan floral arrangements, succulents, wedding and venue styling, and curated gifts. The site brings that boutique charm online.",
+            goal: "Make browsing custom arrangements, booking wedding/event florals, and placing same-day local orders effortless for Manhattan Beach customers.",
+            challenges: [
+                {
+                    title: "Capturing 30+ Years of Heritage",
+                    description: "Reflecting the warmth, craftsmanship, and personal touch of a longtime neighborhood flower shop."
+                },
+                {
+                    title: "Dual Customer Journeys",
+                    description: "Serving both quick same-day bouquet buyers and couples/planners inquiring about wedding and event styling."
+                },
+                {
+                    title: "Local Delivery Clarity",
+                    description: "Clearly communicating the 1 PM same-day delivery cutoff, fresh daily blooms, and phone consultation options."
+                },
+                {
+                    title: "Visual Balance",
+                    description: "Letting vibrant floral photography shine while keeping navigation simple and accessible."
+                }
+            ],
+            solutions: [
+                {
+                    title: "Warm, Story-Driven Layout",
+                    description: "Paired inviting photography with customer reviews and clear service pathways."
+                },
+                {
+                    title: "Dedicated Service Pathways",
+                    description: "Separated Wedding Floral Design, Party & Event Flowers, and Custom Floral Orders for quick exploration."
+                },
+                {
+                    title: "Helpful FAQ & Direct Contact",
+                    description: "Surfaced same-day delivery details, custom order options, and direct phone support clearly."
+                },
+                {
+                    title: "Accessible Responsive Design",
+                    description: "Ensured smooth browsing and easy ordering for local shoppers on mobile devices."
+                }
+            ],
+            results: [
+                {
+                    title: "Authentic Local Presence",
+                    description: "A welcoming digital storefront that mirrors the boutique Manhattan Beach shop."
+                },
+                {
+                    title: "Effortless Service Discovery",
+                    description: "Visitors easily navigate between everyday arrangements, custom orders, and event styling."
+                },
+                {
+                    title: "Higher Buyer Confidence",
+                    description: "Verified customer reviews and clear FAQs answer key delivery and freshness questions upfront."
+                },
+                {
+                    title: "Mobile-Friendly Ordering",
+                    description: "A clean, accessible interface that works smoothly across all screen sizes."
+                }
+            ],
+            gallery: [
+                "./assets/images/growingwild-desktop.png",
+                "./assets/images/growingwild-mobile.png"
+            ],
+            services: ["Product Design", "UI/UX Design", "Shopify Development", "Responsive Design"],
+            stack: ["Shopify", "Zapiet", "Seal Subscriptions", "Omnisend", "Gorgias", "Hotjar", "Microsoft Clarity", "Cloudflare"]
+        },
+
+        booster2: {
+            title: "Booostr",
+            category: "WEB DEVELOPMENT · RESPONSIVE",
+            description: "A responsive, performance-focused frontend build for Booostr's connected nonprofit platform—engineered for clean layouts, fast load times, and seamless cross-device usability.",
+            liveUrl: "https://booostr.co/",
+            type: "Responsive Web Development",
+            industry: "Nonprofit & Community SaaS",
+            role: "Frontend Development",
+            technology: "WordPress, Bootstrap 5, jQuery, W3 Total Cache, Cloudflare",
+            mainImage: "./assets/images/booster-desktop.png",
+            about: "Built to support Booostr's growing suite of nonprofit tools and national Nonprofit Index, this responsive frontend focuses on speed, layout precision, and reliable cross-browser performance.",
+            goal: "Deliver a lightweight, maintainable, and responsive web experience that performs consistently across desktop, tablet, and mobile.",
+            challenges: [
+                {
+                    title: "Content-Rich Pages",
+                    description: "Presenting tool comparisons, testimonials, and index listings cleanly without slowing down page loads."
+                },
+                {
+                    title: "Responsive Precision",
+                    description: "Maintaining balanced spacing and readable typography across wide desktop monitors and compact mobile screens."
+                },
+                {
+                    title: "Cross-Browser Consistency",
+                    description: "Ensuring interactive elements and layouts render reliably across all major browsers."
+                },
+                {
+                    title: "Long-Term Maintainability",
+                    description: "Structuring HTML, CSS, and JavaScript so new tools and landing sections can be added quickly."
+                }
+            ],
+            solutions: [
+                {
+                    title: "Fluid Grid Architecture",
+                    description: "Implemented responsive layouts that adapt smoothly to every viewport size."
+                },
+                {
+                    title: "Performance Optimization",
+                    description: "Kept markup semantic and assets lightweight for fast initial renders and snappy scrolling."
+                },
+                {
+                    title: "Reusable UI Patterns",
+                    description: "Created consistent card, CTA, and section components for uniform styling across pages."
+                },
+                {
+                    title: "Accessible Frontend Code",
+                    description: "Followed semantic HTML and keyboard-friendly interaction patterns."
+                }
+            ],
+            results: [
+                {
+                    title: "Fast Load Performance",
+                    description: "Clean frontend delivery keeps visitors engaged without lag."
+                },
+                {
+                    title: "Consistent Cross-Device UX",
+                    description: "Polished layouts across desktop, tablet, and mobile viewports."
+                },
+                {
+                    title: "Search-Ready Structure",
+                    description: "Semantic markup supports strong technical SEO and accessibility."
+                },
+                {
+                    title: "Easy Scalability",
+                    description: "A modular codebase ready for ongoing platform expansion."
+                }
+            ],
+            gallery: [
+                "./assets/images/booster-desktop.png",
+                "./assets/images/booster-mobile.png"
+            ],
+            services: ["WordPress Development", "Frontend Development", "Responsive Design", "Performance Optimization"],
+            stack: ["WordPress", "Bootstrap 5", "jQuery", "W3 Total Cache", "Redis Cache", "Cloudflare", "Contact Form 7"]
         }
 
     };
@@ -894,6 +1280,5 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
-
 //   Peoject Modal JS End
 
